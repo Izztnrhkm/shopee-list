@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-11",
+ "updated": "2026-12-22",
  "lists": [
   {
    "file": "2026-10-26/toothbrush-toothpaste.json",
@@ -152,6 +152,14 @@
    "listings": 8,
    "about": "Wipers 22\"/17\": Bosch Advantage RM21.90 pick, Bosch Clear Advantage RM43.15 step-up.",
    "group": "Vehicles"
+  },
+  {
+   "file": "2026-12-22/usb-c-ethernet-adapter.json",
+   "name": "USB-C Ethernet Adapter",
+   "items": 1,
+   "listings": 4,
+   "about": "Vention 1000 Mbps RM39.59 pick, UGREEN RM51.43 alternative.",
+   "group": "Personal & tech"
   }
  ],
  "groups": [

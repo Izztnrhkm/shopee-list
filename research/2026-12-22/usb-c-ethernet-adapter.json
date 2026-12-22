@@ -1,0 +1,99 @@
+{
+ "shopeeList": 1,
+ "list": "USB-C Ethernet Adapter",
+ "researchedAt": "2026-12-22",
+ "items": [
+  {
+   "name": "USB-C Ethernet adapter (Vention 1000 Mbps)",
+   "qty": 1,
+   "notes": "Select the 1000 Mbps option, not 100 Mbps.",
+   "verdict": "buy",
+   "image": "https://down-my.img.susercontent.com/file/c543c9d1016678793c78d5b474708153",
+   "summary": "The Vention 1000 Mbps is the cheapest listing that passes the quality floor, at RM39.59 from its Mall store. UGREEN has far more ratings for RM11.84 more.",
+   "pros": [
+    "Works from a data-only USB-C port",
+    "RTL8153 chip stated in the listing",
+    "1-year warranty stated"
+   ],
+   "cons": [
+    "The cheapest option on the page is only 100 Mbps",
+    "The listing says a driver may be needed"
+   ],
+   "sources": [
+    {
+     "title": "TP-Link UE300C specifications",
+     "url": "https://www.tp-link.com/uk/products/details/ue300c.html"
+    },
+    {
+     "title": "USB Ethernet adapters and Linux drivers (ComputingForGeeks)",
+     "url": "https://computingforgeeks.com/best-usb-ethernet-adapter-linux/"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/81286286/4469846293",
+     "shop": "Vention Flagship Store",
+     "price": 39.59,
+     "rating": 4.9,
+     "ratingCount": 464,
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price shown is Shopee's After Voucher price",
+     "notes": "Choose '1000 Mbps' (RM39.59). The RM25.91 headline is the 100 Mbps version. 1000 Mbps (upgrade) is RM40.41. Listing states RTL8153, 1-year warranty.",
+     "tag": "PICK",
+     "checked": "2026-12-22",
+     "image": "https://down-my.img.susercontent.com/file/c543c9d1016678793c78d5b474708153",
+     "shipping": 0
+    },
+    {
+     "url": "https://shopee.com.my/product/331309804/9914467412",
+     "shop": "UGREEN OFFICIAL MALAYSIA",
+     "price": 51.43,
+     "rating": 5.0,
+     "ratingCount": "2.6k",
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price shown is Shopee's After Voucher price",
+     "notes": "Variant 'Type C Ethernet'. Chipset not stated in the text read. The hub variant was out of stock.",
+     "tag": "ALT",
+     "checked": "2026-12-22",
+     "image": "https://down-my.img.susercontent.com/file/sg-11134201-8259q-mse0878m28zm51",
+     "shipping": 0
+    },
+    {
+     "url": "https://shopee.com.my/product/29415875/8306203647",
+     "shop": "TP-Link Official Store",
+     "price": 75.65,
+     "rating": 4.9,
+     "ratingCount": 158,
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price shown is Shopee's After Voucher price",
+     "notes": "UE300C, RTL8153, Linux listed by TP-Link. Under 300 ratings, so the review floor is relaxed for the official store. Shipping fee not read.",
+     "tag": "RELAXED",
+     "checked": "2026-12-22",
+     "image": "https://down-my.img.susercontent.com/file/my-11134207-820l9-mpa99tzacyktd7"
+    },
+    {
+     "url": "https://shopee.com.my/product/143583176/29204414622",
+     "shop": "SUPER J.M. Global Store",
+     "price": 23.99,
+     "rating": 4.8,
+     "ratingCount": "4.3k",
+     "badge": "preferred",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price shown is Shopee's After Voucher price",
+     "notes": "'1000Mbps Type C' is RM23.99; the RM7.14 headline is 100 Mbps. Fails the floor: no brand, and it claims 'up to 5 Gbps' for a Gigabit port.",
+     "tag": "CHEAPER_BUT",
+     "checked": "2026-12-22",
+     "image": "https://down-my.img.susercontent.com/file/cn-11134207-7r98o-lx9h3l3u5u7767",
+     "shipping": 0
+    }
+   ]
+  }
+ ]
+}
