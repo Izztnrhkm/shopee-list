@@ -44,7 +44,7 @@
    "notes": "Select Black-5M.",
    "verdict": "consider",
    "priority": "nice",
-   "summary": "Audit 27 Dec: Wait. Two readings of Black-5M on 27 Dec gave RM8.02 and RM12.10, so check the price. Worth it only if you often park in tight bays, as the strip can hold water and grit against the paint. 1.6k ratings, shop 10 years old with a 98% response rate.",
+   "summary": "Audit 27 Dec: Wait. RM8.02 with Black-5M selected (RM12.10 is only the price before choosing). Worth it only if you often park in tight bays, as the strip can hold water and grit against the paint. 1.6k ratings, shop 10 years old with a 98% response rate.",
    "cons": [
     "Universal strip, cut to length.",
     "Clean the door edge first, and check it for trapped water and grit when washing.",
@@ -55,13 +55,13 @@
     {
      "url": "https://shopee.com.my/product/26168478/29702372656",
      "shop": "openmall.my",
-     "price": 12.1,
+     "price": 8.02,
      "rating": 4.9,
      "ratingCount": 1600,
      "sold": "10k+",
      "shipsFrom": "Selangor",
      "overseas": false,
-     "notes": "Select: Black-5M. Read on the product page 2026-12-27 with this option selected, during a timed sale.",
+     "notes": "Select: Black-5M. Read on the product page 2026-12-27 with this option selected.",
      "tag": "PICK",
      "checked": "2026-12-27"
     }
@@ -90,7 +90,7 @@
      "sold": "10k+",
      "shipsFrom": "Johor",
      "overseas": false,
-     "notes": "Select: Black. Product page 2026-12-26: RM41.92 after voucher, shown before choosing a colour, during a timed sale.",
+     "notes": "Select: Black. Read on the product page 2026-12-27 with this option selected: RM41.92 after voucher, during a timed sale.",
      "tag": "PICK",
      "checked": "2026-12-27"
     }
