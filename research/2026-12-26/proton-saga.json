@@ -580,6 +580,50 @@
    ]
   },
   {
+   "name": "Glass cleaner (Meguiar's Perfect Clarity Glass Cleaner G8224)",
+   "qty": 1,
+   "notes": "Spray onto the cloth, not onto the glass.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Highly rated, from an established shop. Meguiar's says ammonia-free and safe on factory and aftermarket tint.",
+   "cons": [
+    "Spray onto the cloth for the inside of the windscreen.",
+    "It will not remove etched water spots."
+   ],
+   "sources": [
+    {
+     "title": "Meguiar's product page",
+     "url": "https://www.meguiars.com/automotive/products/meguiarsr-perfect-claritytm-glass-cleaner-g8224-24-oz-spray"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/36592523/2099876957",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 38.1,
+     "rating": 5.0,
+     "ratingCount": 1300,
+     "sold": "8k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 709ml. Read on the product page 2026-12-26, after voucher. A shop voucher may apply only once per order.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/20238642/7017549490",
+     "shop": "CARPRO Malaysia",
+     "price": 58.0,
+     "rating": 5.0,
+     "sold": "663",
+     "overseas": false,
+     "notes": "CARPRO Clarify glass cleaner. Select: 500ml. Search-card price; product page not opened.",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
    "name": "Tyre dressing (IGL Ecoshine Tyre dressing, water-based)",
    "qty": 1,
    "notes": "Sidewalls only, never the tread.",
@@ -939,8 +983,7 @@
    "summary": "Best seller among the triangles seen, from a shop 7 years old.",
    "cons": [
     "The listing does not mention MS 1409 or SIRIM.",
-    "Check the boot first: the car may already have a triangle.",
-    "No reflective vest was checked."
+    "Check the boot first: the car may already have a triangle."
    ],
    "sources": [],
    "listings": [
@@ -954,6 +997,123 @@
      "shipsFrom": "Selangor",
      "overseas": false,
      "notes": "ShopeeVIP price on the product page 2026-12-26; RM7.56 without VIP. The page showed only 2 left at the discounted price.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Reflective vest (Safety vest with V-shape reflective stripe)",
+   "qty": 1,
+   "notes": "Yellow. One per person who may step out of the car.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Most ratings of the vests opened, from a shop 8 years old.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "The shop answers 66% of chats, below the usual 80%.",
+    "The listing states no safety certification.",
+    "Keep it inside the car, not in the boot."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/127725920/5315161610",
+     "shop": "Vermax Hardware Shop",
+     "price": 7.5,
+     "rating": 4.9,
+     "ratingCount": 2100,
+     "sold": "20k+",
+     "shipsFrom": "Pulau Pinang",
+     "overseas": false,
+     "notes": "Select: Yellow, free size. Product page 2026-12-26 showed RM7.35 to RM7.50; the higher price is used, not from a variant click.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Escape hammer (Baseus Life-Saving Escape Hammer with seat belt cutter)",
+   "qty": 1,
+   "notes": "Keep it within reach of the driver.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Official store, 5.7k ratings, fulfilled by Shopee.",
+   "cons": [
+    "Escape tools do not get through laminated side glass, and hammer types do not work underwater (AAA).",
+    "Check the marking in the corner of each side window for tempered glass, and keep the tool within the driver's reach."
+   ],
+   "sources": [
+    {
+     "title": "AAA escape tool tests",
+     "url": "https://newsroom.aaa.com/2019/07/vehicle-escape-tools-testing"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/120593423/2855279288",
+     "shop": "Baseus Official Store",
+     "price": 17.9,
+     "rating": 4.9,
+     "ratingCount": 5700,
+     "sold": "20k+",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26, after voucher, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Boot tray (EVA luggage boot tray, Proton Saga 2016 to MC2 / MC3)",
+   "qty": 1,
+   "notes": "Protects the boot carpet from wet washing gear.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Made for the Saga from 2016 to MC2 and MC3. Shop is 10 years old.",
+   "cons": [
+    "It arrives folded, so creases and a mild smell at first are normal."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/8330810/313503067",
+     "shop": "Car Online Automart",
+     "price": 33.0,
+     "rating": 4.9,
+     "ratingCount": 1600,
+     "sold": "9k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Side window shades (Magnetic net sunshade, Saga MC3 / MC2 / VVT)",
+   "qty": 1,
+   "notes": "For parking. Check how many pieces are included.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "The listing names Saga MC2 and MC3. Shop is 6 years old.",
+   "cons": [
+    "The number of pieces was not confirmed: check the photos or ask.",
+    "Remove the front window shades before driving."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/321724875/29889827825",
+     "shop": "KAKI KERETA AUTO SUPPLY SDN BHD",
+     "price": 24.88,
+     "rating": 4.9,
+     "ratingCount": 1300,
+     "sold": "10k+",
+     "shipsFrom": "Pulau Pinang",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26, after voucher.",
      "tag": "PICK",
      "checked": "2026-12-26"
     }
@@ -1371,6 +1531,113 @@
      "shipsFrom": "Selangor",
      "overseas": false,
      "notes": "Select: J01-800mAh-Red Laser (assumed for headline price, not clicked). After voucher, on product page 2026-12-26",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Dashcam, front and rear (70mai A410 Neo, 2.5K front + 1080P rear)",
+   "qty": 1,
+   "notes": "Select Front n Rear, then Device Only. A memory card is extra.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Front and rear cameras from a shop 9 years old with 99% response.",
+   "cons": [
+    "Device Only has no memory card, so add one.",
+    "Power it from the 12V socket and do not splice wiring: electrical faults linked to accessories could complicate a Proton warranty claim. 70mai requires a separate Hardwire Kit for parking surveillance"
+   ],
+   "sources": [
+    {
+     "title": "70mai A410 Neo page",
+     "url": "https://new-cdn-res.70mai.com/global/a410neo"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/36592523/5687528828",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 284.25,
+     "rating": 4.9,
+     "ratingCount": 1600,
+     "sold": "4k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Front n Rear + Device Only. Read on the product page 2026-12-26 after selecting Front n Rear and Device Only, with voucher. RM369.75 with the 64GB card option. A shop voucher may apply only once per order.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Jump starter (Baseus Super Energy Alpha Jump Starter 600A)",
+   "qty": 1,
+   "notes": "For a flat battery. Skip it while the battery is healthy.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Baseus Flagship Store, 5.0 from 1.1k ratings, shop 3 years old.",
+   "cons": [
+    "The Saga battery is 12 V.",
+    "No engine-size rating was found for this model.",
+    "Low priority while the battery is healthy.",
+    "Do not leave a lithium pack in a hot parked car.",
+    "Follow the owner's manual for connection points."
+   ],
+   "sources": [
+    {
+     "title": "Retailer specification page",
+     "url": "https://www.applegadgetsbd.com/product/baseus-600a-super-energy-alpha-series-jump-starter"
+    },
+    {
+     "title": "Proton Saga owner manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1123507148/28112449744",
+     "shop": "Baseus Flagship Store",
+     "price": 169.0,
+     "rating": 5.0,
+     "ratingCount": 1100,
+     "sold": "8k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26, after voucher, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Cabin air filter (Cabin air filter PW954147, Saga VVT / Iriz / Persona 2017-2025)",
+   "qty": 1,
+   "notes": "Only when the current filter is due.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Part PW954147, titled for Saga VVT 2017 to 2025. Shop is 9 years old.",
+   "cons": [
+    "CN95 is the seller's claim, not checked.",
+    "The listing says Sanden type: compare it with the filter in the car.",
+    "Ask Proton whether the next service already replaces it."
+   ],
+   "sources": [
+    {
+     "title": "SoyaCincau: Proton N95 cabin filter",
+     "url": "https://soyacincau.com/2020/07/09/proton-n95-cabin-filter-saga-persona-iriz-exora/"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/61882917/27902942336",
+     "shop": "FRASB",
+     "price": 9.99,
+     "rating": 4.9,
+     "ratingCount": 2300,
+     "sold": "7k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: BLACK CN95 or BLUE CN95. Product page 2026-12-26 showed RM7.99 to RM9.99; the higher price is used, not from a variant click.",
      "tag": "PICK",
      "checked": "2026-12-26"
     }
