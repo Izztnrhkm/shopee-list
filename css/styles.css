@@ -5,7 +5,6 @@
 @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/plus-jakarta-sans-latin-400-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/plus-jakarta-sans-latin-600-normal.woff2') format('woff2'); }
 @font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/plus-jakarta-sans-latin-700-normal.woff2') format('woff2'); }
-@font-face { font-family: 'Plus Jakarta Sans'; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/plus-jakarta-sans-latin-800-normal.woff2') format('woff2'); }
 
 :root {
   --bg: #f5f5f7;
@@ -301,7 +300,8 @@ input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--accent); m
 .summary-card .muted { font-size: 13px; }
 
 .list-grid, .items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.list-card { overflow: hidden; display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
+/* clip, not hidden: hidden would make each tile its own scroller and stop the scroll reveal. */
+.list-card { overflow: hidden; overflow: clip; display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
 .list-card .main { padding: 14px 16px 18px; display: flex; flex-direction: column; gap: 1px; }
 .list-card .name { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; overflow-wrap: anywhere; }
 .amount { font-size: 15px; font-weight: 600; white-space: nowrap; }
@@ -316,7 +316,7 @@ input[type=checkbox] { width: 22px; height: 22px; accent-color: var(--accent); m
 .group-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 0 2px; font-size: 14px; }
 .group-head h2 { font-size: 21px; font-weight: 600; letter-spacing: -0.015em; }
 .items { list-style: none; margin: 0; padding: 0; }
-.item { position: relative; overflow: hidden; }
+.item { position: relative; overflow: hidden; overflow: clip; }
 .item-link { height: 100%; display: flex; flex-direction: column; text-decoration: none; color: var(--text); }
 .item-text { padding: 12px 16px 18px; display: flex; flex-direction: column; gap: 4px; }
 .item-name { font-size: 15.5px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.28; overflow-wrap: break-word; }
@@ -450,11 +450,24 @@ body.reviewing { --tabbar-h: 0px; }
   .review-body { width: 100%; max-width: 620px; margin: 0 auto; }
 }
 
+/* With room for them, the item's buttons sit in the page, so they never cover the photo, the
+   priority or the sale switch. Phones, also on their side, keep them pinned. */
+@media (min-width: 900px), (min-width: 640px) and (min-height: 560px) {
+  .reviewing .bottom-actions { position: static; padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .bottom-actions .inner { max-width: none; padding: 0; }
+  .bottom-actions .btn { padding: 8px 20px; }
+}
+@media (min-width: 900px) and (max-width: 1099px) {
+  .bottom-actions .inner { flex-wrap: wrap; }
+  .bottom-actions .btn { flex: 1; }
+  .bottom-actions .btn.grow { flex-basis: 100%; }
+}
+
 @media (min-width: 900px) {
   /* The tabs move up into the header, as on a website. */
   :root { --tabbar-h: 0px; }
   .tabbar, .reviewing .tabbar {
-    display: flex; justify-content: center; gap: 8px; top: 0; bottom: auto; left: 50%; right: auto; transform: translateX(-50%);
+    display: flex; justify-content: center; gap: 8px; top: env(safe-area-inset-top); bottom: auto; left: 50%; right: auto; transform: translateX(-50%);
     height: var(--topbar-h); padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
   }
   .tabbar[hidden] { display: none; }
@@ -463,15 +476,13 @@ body.reviewing { --tabbar-h: 0px; }
   .home > .page-title { margin-top: 44px; }
   .home, .one-list { gap: 40px; }
 
-  /* The bars float over the page as one rounded pill. */
-  .totalbar, .bottom-actions, .reviewing .bottom-actions {
+  /* The totals bar floats over the page as one rounded pill. */
+  .totalbar {
     left: 50%; right: auto; bottom: 24px; transform: translateX(-50%); padding: 0; border-radius: 999px;
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.14);
   }
   .totalbar-inner { padding: 8px 8px 8px 26px; gap: 32px; }
   .totalbar .label { white-space: nowrap; }
-  .bottom-actions .inner { padding: 8px; }
-  .bottom-actions .btn { padding: 8px 22px; }
 
   .has-rail .rail { position: relative; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 4px 4px 12px; }
   .rail::before, .rail::after { content: ''; margin: auto; }
@@ -488,13 +499,14 @@ body.reviewing { --tabbar-h: 0px; }
   .rail-item.bought { opacity: 0.55; }
 
   .review-body { max-width: none; gap: 56px; }
-  .review-card { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); grid-template-rows: 1fr auto auto 1fr; gap: 24px 64px; }
+  .review-card { display: grid; grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); grid-template-rows: 1fr auto auto auto 1fr; gap: 24px 64px; }
   .review-card .photo.hero { grid-row: 1 / -1; height: auto; aspect-ratio: 1; max-height: 600px; border-radius: 32px; }
   .review-main { grid-row: 2; align-items: flex-start; text-align: left; gap: 14px; }
   .review-main .chips, .price-line { justify-content: flex-start; }
   .item-title { font-size: clamp(36px, 4vw, 48px); line-height: 1.06; }
   .price-now { font-size: 26px; }
-  .decide { grid-row: 3; }
+  .bottom-actions { grid-row: 3; }
+  .decide { grid-row: 4; }
   .panels { width: 100%; max-width: 760px; margin: 0 auto; }
 }
 

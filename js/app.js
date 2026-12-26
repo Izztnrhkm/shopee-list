@@ -746,7 +746,8 @@ function swipeable(el) {
   let from = null;
   el.addEventListener('touchstart', (e) => {
     const t = e.touches[0];
-    from = e.touches.length === 1 && t.clientX > 28 && t.clientX < window.innerWidth - 28 ? { x: t.clientX, y: t.clientY } : null;
+    const zoomed = window.visualViewport && window.visualViewport.scale > 1.01; // then a drag looks around the photo
+    from = e.touches.length === 1 && !zoomed && t.clientX > 28 && t.clientX < window.innerWidth - 28 ? { x: t.clientX, y: t.clientY } : null;
   }, { passive: true });
   el.addEventListener('touchend', (e) => {
     if (!from) return;
@@ -837,6 +838,24 @@ function productView(listId, productId) {
   const url = pick && cleanUrl(pick.url);
   const seller = sellerLine(pick);
 
+  // Pinned to the bottom on phones; beside the photo, above the priority, on wide screens.
+  const actions = h('div', { class: 'bottom-actions' },
+    h('div', { class: 'inner' },
+      url
+        ? h('a', { class: 'btn primary big grow', href: url, target: '_blank', rel: 'noopener noreferrer' }, icon('open'), 'Open in Shopee')
+        : h('button', { class: 'btn primary big grow', type: 'button', onClick: () => listingDialog(product, pick || undefined) }, icon('plus'), pick ? 'Add shop link' : 'Add a listing'),
+      h('button', {
+        class: 'btn big buy-btn', type: 'button', 'aria-pressed': String(!!product.bought), 'aria-label': 'Bought', 'data-sound': 'none', dataset: { keep: 'bought' },
+        onClick: (e) => {
+          fx.play(product.bought ? 'unbought' : 'bought');
+          if (!product.bought) fx.confetti(e.currentTarget);
+          save(store.updateProduct(product.id, boughtPatch(!product.bought)), product.bought ? 'Marked not bought' : 'Marked as bought');
+        },
+      }, icon('tick'), 'Bought'),
+      after
+        ? stepLink(productHref(after.listId, after.id), { class: 'btn big', 'aria-label': `Next: ${splitName(after.name).short}`, dataset: { keep: 'next' } }, 'Next', icon('next'))
+        : h('a', { class: 'btn big', href: review.href, dataset: { keep: 'next' } }, 'Done')));
+
   const card = h('article', { class: 'review-card' },
     photo(productImage(product), 'hero', product.name, product.id),
     h('div', { class: 'review-main' },
@@ -852,6 +871,7 @@ function productView(listId, productId) {
       reason ? h('p', { class: 'summary-text' }, reason) : null,
       watch.length ? h('div', { class: 'watch' }, h('h2', {}, 'Watch out'), bullets(watch, 'cons')) : null,
       product.notes ? h('p', { class: 'note' }, h('strong', {}, 'Note: '), product.notes) : null),
+    actions,
     h('div', { class: 'decide' },
       h('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Priority' },
         Object.entries(PRIORITIES).map(([key, label]) => h('button', {
@@ -906,22 +926,6 @@ function productView(listId, productId) {
       h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'More: edit, add listing, delete', onClick: more }, icon('more'))),
     rail,
     swipeable(h('div', { class: 'review-body' }, card, details)),
-    h('div', { class: 'bottom-actions' },
-      h('div', { class: 'inner' },
-        url
-          ? h('a', { class: 'btn primary big grow', href: url, target: '_blank', rel: 'noopener noreferrer' }, icon('open'), 'Open in Shopee')
-          : h('button', { class: 'btn primary big grow', type: 'button', onClick: () => listingDialog(product, pick || undefined) }, icon('plus'), pick ? 'Add shop link' : 'Add a listing'),
-        h('button', {
-          class: 'btn big buy-btn', type: 'button', 'aria-pressed': String(!!product.bought), 'aria-label': 'Bought', 'data-sound': 'none', dataset: { keep: 'bought' },
-          onClick: (e) => {
-            fx.play(product.bought ? 'unbought' : 'bought');
-            if (!product.bought) fx.confetti(e.currentTarget);
-            save(store.updateProduct(product.id, boughtPatch(!product.bought)), product.bought ? 'Marked not bought' : 'Marked as bought');
-          },
-        }, icon('tick'), 'Bought'),
-        after
-          ? stepLink(productHref(after.listId, after.id), { class: 'btn big', 'aria-label': `Next: ${splitName(after.name).short}`, dataset: { keep: 'next' } }, 'Next', icon('next'))
-          : h('a', { class: 'btn big', href: review.href, dataset: { keep: 'next' } }, 'Done'))),
   );
 }
 
