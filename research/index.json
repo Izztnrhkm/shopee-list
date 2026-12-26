@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-26",
  "lists": [
   {
    "file": "2026-10-26/toothbrush-toothpaste.json",
@@ -159,6 +159,14 @@
    "items": 1,
    "listings": 4,
    "about": "Vention 1000 Mbps RM39.59 pick, UGREEN RM51.43 alternative.",
+   "group": "Personal & tech"
+  },
+  {
+   "file": "2026-12-26/mens-outfits.json",
+   "name": "Men's Outfits",
+   "items": 24,
+   "listings": 25,
+   "about": "24 pieces for nine outfits: office, formal, Raya, casual, gym and hiking. Prices from 26 Dec, some with vouchers.",
    "group": "Personal & tech"
   }
  ],

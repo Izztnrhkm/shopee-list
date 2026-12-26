@@ -1,0 +1,527 @@
+{
+ "shopeeList": 1,
+ "list": "Men's Outfits",
+ "researchedAt": "2026-12-26",
+ "items": [
+  {
+   "name": "Bentop long sleeve white shirt",
+   "qty": 1,
+   "notes": "For: Office, Formal.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Meets every quality rule. XS to 5XL, regular or slim. Listed as 100% cotton.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/253501442/16584625706",
+     "shop": "Bentop Collection Official",
+     "price": 50.47,
+     "rating": 4.9,
+     "ratingCount": "2.7k",
+     "badge": "mall",
+     "notes": "XS to 5XL, regular or slim. Listed as 100% cotton.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Bentop Premium Straight Cut Slack V2, black",
+   "qty": 1,
+   "notes": "For: Office, Friday prayers and family visits, Batik for dinners and events.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Meets every quality rule. Waist 27 to 42. The price is a ShopeeVIP price.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/253501442/25212476064",
+     "shop": "Bentop Collection Official",
+     "price": 48.09,
+     "rating": 4.9,
+     "ratingCount": "3.3k",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "Waist 27 to 42. The price is a ShopeeVIP price.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "camel active burnished cowhide belt, black",
+   "qty": 1,
+   "notes": "For: Office, Formal, Batik for dinners and events, Smart casual.",
+   "verdict": "consider",
+   "priority": "must",
+   "summary": "Best match found, but it misses at least one quality rule: Only 51 reviews. Sizes 38 to 46 in. ShopeeVIP price, after voucher.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/243558369/5746199854",
+     "shop": "camel active",
+     "price": 134.3,
+     "rating": 5.0,
+     "ratingCount": "51",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "Only 51 reviews. Sizes 38 to 46 in. ShopeeVIP price, after voucher.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Clarks Berwick Lo black leather loafer",
+   "qty": 1,
+   "notes": "For: Office, Formal, Batik for dinners and events, Smart casual.",
+   "verdict": "consider",
+   "priority": "must",
+   "summary": "Best match found, but it misses at least one quality rule: 119 reviews, official store. Price is after the RM40 shop voucher.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/157866337/40750314019",
+     "shop": "Clarks Malaysia Official Store",
+     "price": 358.9,
+     "rating": 4.9,
+     "ratingCount": "119",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "119 reviews, official store. Price is after the RM40 shop voucher.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/157866337/6764653161",
+     "shop": "Clarks Malaysia Official Store",
+     "price": 210.0,
+     "rating": 4.9,
+     "ratingCount": 170,
+     "badge": "mall",
+     "voucher": "RM40 off shown; minimum spend not checked",
+     "notes": "Clarks Tilden Plain, wide fit. Fewer sizes in stock than the Berwick.",
+     "tag": "ALT",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Pazze single breasted blazer, black, slim fit",
+   "qty": 1,
+   "notes": "For: Formal.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. 89% response, 7 years. Polyester, dry clean. Price is after the shop voucher. Replaces the HLA jacket (7 reviews).",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/243549096/29414257494",
+     "shop": "Pazze Official Store",
+     "price": 145.9,
+     "rating": 4.9,
+     "ratingCount": "582",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "89% response, 7 years. Polyester, dry clean. Price is after the shop voucher. Replaces the HLA jacket (7 reviews).",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Pazze slim fit formal slacks, black",
+   "qty": 1,
+   "notes": "For: Formal.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. Same shop as the blazer, but sold separately, so an exact shade match is not confirmed.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/243549096/7055896841",
+     "shop": "Pazze Official Store",
+     "price": 49.9,
+     "rating": 4.9,
+     "ratingCount": "3k",
+     "badge": "mall",
+     "notes": "Same shop as the blazer, but sold separately, so an exact shade match is not confirmed.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Plain necktie with clip and gift box, Dark Blue",
+   "qty": 1,
+   "notes": "For: Formal.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. Polyester. RM14.69 to RM14.89 by colour.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/6485820/5804566479",
+     "shop": "jackbox",
+     "price": 14.89,
+     "rating": 4.9,
+     "ratingCount": "4.8k",
+     "notes": "Polyester. RM14.69 to RM14.89 by colour.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Bentop Baju Melayu Modern Fit, top and trousers",
+   "qty": 1,
+   "notes": "For: Hari Raya and nikah.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. XS to 4XL, 12 colours. Includes 5 crystal buttons. Wuduk zips on both sleeves, slight stretch. The price is a ShopeeVIP price.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/253501442/24569713775",
+     "shop": "Bentop Collection Official",
+     "price": 60.88,
+     "rating": 5.0,
+     "ratingCount": "360",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "XS to 4XL, 12 colours. Includes 5 crystal buttons. Wuduk zips on both sleeves, slight stretch. The price is a ShopeeVIP price.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Sampin songket 2 m, black and gold",
+   "qty": 1,
+   "notes": "For: Hari Raya and nikah.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. RM26 to RM31 by pattern.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/66400698/3977464454",
+     "shop": "Putera Galaxy",
+     "price": 26.0,
+     "rating": 4.9,
+     "ratingCount": "12k",
+     "notes": "RM26 to RM31 by pattern.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Songkok Fajar thick velvet, 4 in",
+   "qty": 1,
+   "notes": "For: Hari Raya and nikah.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: 74% response. Head size 21 to 23 in, so measure first. The 4 1/2 in height may cost up to RM69.99.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/408820087/3683529527",
+     "shop": "SONGKOK FAJAR",
+     "price": 62.99,
+     "rating": 4.9,
+     "ratingCount": "617",
+     "notes": "74% response. Head size 21 to 23 in, so measure first. The 4 1/2 in height may cost up to RM69.99.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "L'VINZ Comfort Capal 2027, brown or black",
+   "qty": 1,
+   "notes": "For: Hari Raya and nikah, Friday prayers and family visits.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. EU 39 to 44. PU, not real leather.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1015149367/24702007592",
+     "shop": "L'VINZ",
+     "price": 29.9,
+     "rating": 4.9,
+     "ratingCount": "2.2k",
+     "notes": "EU 39 to 44. PU, not real leather.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Kurta Daud cotton linen, long sleeve",
+   "qty": 1,
+   "notes": "For: Friday prayers and family visits.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: 232 reviews. S to 3XL, 7 colours. Price confirmed: ShopeeVIP, after voucher.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1145653679/45703789612",
+     "shop": "Waw Collection",
+     "price": 52.3,
+     "rating": 4.9,
+     "ratingCount": "232",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "232 reviews. S to 3XL, 7 colours. Price confirmed: ShopeeVIP, after voucher.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Batik Arkanza Renjana lined cotton shirt, long sleeve",
+   "qty": 1,
+   "notes": "For: Batik for dinners and events.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: Ships from Indonesia. Printed batik, slim fit. An Indonesian design, not Malaysian batik.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/348818844/27701657893",
+     "shop": "batikarkanza.my",
+     "price": 86.79,
+     "rating": 4.9,
+     "ratingCount": "8k",
+     "shipsFrom": "Indonesia",
+     "overseas": true,
+     "notes": "Ships from Indonesia. Printed batik, slim fit. An Indonesian design, not Malaysian batik.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Cheetah premium cotton pique polo",
+   "qty": 1,
+   "notes": "For: Smart casual.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. S to XXL, 100% cotton pique. Navy, black, maroon and more.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/92927199/15297584669",
+     "shop": "Cheetah Official Shop",
+     "price": 39.2,
+     "rating": 5.0,
+     "ratingCount": "520",
+     "badge": "mall",
+     "notes": "S to XXL, 100% cotton pique. Navy, black, maroon and more.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Levi's 502 Regular Taper jeans",
+   "qty": 1,
+   "notes": "For: Smart casual.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. W28 to W40 in L32, including W33, W34 and W36. 99% cotton, 1% elastane.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/21657241/1977807809",
+     "shop": "Levi's Official Store",
+     "price": 236.8,
+     "rating": 5.0,
+     "ratingCount": "1.4k",
+     "badge": "mall",
+     "notes": "W28 to W40 in L32, including W33, W34 and W36. 99% cotton, 1% elastane.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Oxwhite premium cotton crew tee",
+   "qty": 1,
+   "notes": "For: Travel and staycation.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: 69% response. L in stock, XL sold out. 95% combed cotton.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/139443655/13247695482",
+     "shop": "OXWHITE Official Store",
+     "price": 52.84,
+     "rating": 5.0,
+     "ratingCount": "4.6k",
+     "notes": "69% response. L in stock, XL sold out. 95% combed cotton.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "HLA drawstring shorts, green",
+   "qty": 1,
+   "notes": "For: Travel and staycation.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: 107 reviews and 64% response. Black and grey sold out.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/283696427/43435559730",
+     "shop": "HLA Official Store",
+     "price": 39.0,
+     "rating": 4.9,
+     "ratingCount": "107",
+     "badge": "mall",
+     "notes": "107 reviews and 64% response. Black and grey sold out.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Skechers Hyper Slide Simplex walking sandals",
+   "qty": 1,
+   "notes": "For: Travel and staycation.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. US 7 to 11. Price shown was after voucher; search showed RM280.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/28244780/21518022919",
+     "shop": "Skechers Malaysia",
+     "price": 210.0,
+     "rating": 5.0,
+     "ratingCount": "512",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "US 7 to 11. Price shown was after voucher; search showed RM280.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Under Armour Tech 2.0 short sleeve",
+   "qty": 1,
+   "notes": "For: Gym and running.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. XS to XXL. RM69.30 to RM99 by colour; the cheapest colour was not confirmed.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/313468015/6758458906",
+     "shop": "Under Armour Malaysia Official Store",
+     "price": 69.3,
+     "rating": 4.9,
+     "ratingCount": "393",
+     "badge": "mall",
+     "notes": "XS to XXL. RM69.30 to RM99 by colour; the cheapest colour was not confirmed.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Decathlon Domyos FST 100 training shorts",
+   "qty": 1,
+   "notes": "For: Gym and running.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. S to XXL, quick-dry.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/476554380/3395281573",
+     "shop": "Decathlon Official Store",
+     "price": 19.0,
+     "rating": 4.9,
+     "ratingCount": "9.4k",
+     "badge": "mall",
+     "notes": "S to XXL, quick-dry.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Skechers Slip-Ins Performance Max Run",
+   "qty": 1,
+   "notes": "For: Gym and running.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: 94 reviews, official store. US 7 to 12 all in stock. Price shown was after voucher.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/28244780/48406479834",
+     "shop": "Skechers Malaysia",
+     "price": 284.25,
+     "rating": 5.0,
+     "ratingCount": "94",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "94 reviews, official store. US 7 to 12 all in stock. Price shown was after voucher.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Decathlon hiking long sleeve T-shirt, navy",
+   "qty": 1,
+   "notes": "For: Easy day hike.",
+   "verdict": "consider",
+   "priority": "should",
+   "summary": "Best match found, but it misses at least one quality rule: 163 reviews. S to 2XL. UV rating not confirmed.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/476554380/11320117793",
+     "shop": "Decathlon Official Store",
+     "price": 59.0,
+     "rating": 4.9,
+     "ratingCount": "163",
+     "badge": "mall",
+     "notes": "163 reviews. S to 2XL. UV rating not confirmed.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Decathlon trekking quick-dry trousers",
+   "qty": 1,
+   "notes": "For: Easy day hike.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. Adjustable waist. Price is after voucher. Exact fabric mix not confirmed.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/476554380/4695210384",
+     "shop": "Decathlon Official Store",
+     "price": 121.0,
+     "rating": 4.9,
+     "ratingCount": "388",
+     "badge": "mall",
+     "voucher": "Price shown needs a voucher or ShopeeVIP; see notes",
+     "notes": "Adjustable waist. Price is after voucher. Exact fabric mix not confirmed.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Quechua NH50 Low hiking shoes",
+   "qty": 1,
+   "notes": "For: Easy day hike.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Meets every quality rule. UK 5.5 to 11. Light and dry trails.",
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/476554380/29503787753",
+     "shop": "Decathlon Official Store",
+     "price": 69.0,
+     "rating": 4.9,
+     "ratingCount": "894",
+     "badge": "mall",
+     "notes": "UK 5.5 to 11. Light and dry trails.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}
