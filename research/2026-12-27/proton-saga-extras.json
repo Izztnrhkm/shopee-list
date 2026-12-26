@@ -61,7 +61,7 @@
      "sold": "10k+",
      "shipsFrom": "Selangor",
      "overseas": false,
-     "notes": "Select: Black-5M. Product page 2026-12-26: RM12.10 shown before choosing an option; the 5 m strip may cost more.",
+     "notes": "Select: Black-5M. Read on the product page 2026-12-27 with this option selected, during a timed sale.",
      "tag": "PICK",
      "checked": "2026-12-27"
     }
@@ -128,19 +128,31 @@
    "image": "https://down-my.img.susercontent.com/file/cn-11134207-820l4-mwp6rhwvxzbla0"
   },
   {
-   "name": "Car cover (Silver 3-layer car cover, PVC with cotton lining)",
+   "name": "Car cover (Yama cover for Proton Saga VVT, L size)",
    "qty": 1,
-   "notes": "Ask the seller which size fits before ordering.",
+   "notes": "Only for a clean, dry car.",
    "verdict": "consider",
    "priority": "nice",
-   "summary": "Cotton layer for gloss paint, 720 ratings, shop 5 years old with a 100% response rate. The Saga-named Yama cover (RM33.41) is nylon and PVC with no lining mentioned.",
+   "summary": "Sold for the Saga by name. 545 ratings, shop 10 years old with a 99% response rate.",
    "cons": [
-    "Ask which size fits a car 4335 x 1690 x 1515 mm.",
-    "Rated 4.7.",
+    "Nylon and PVC with no soft lining.",
     "Put it only on a clean, dry car: trapped dust scratches gloss paint."
    ],
    "sources": [],
    "listings": [
+    {
+     "url": "https://shopee.com.my/product/8330810/1544534077",
+     "shop": "Car Online Automart",
+     "price": 33.41,
+     "rating": 4.9,
+     "ratingCount": 545,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26, one option only, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
     {
      "url": "https://shopee.com.my/product/592930801/55451389952",
      "shop": "Goodshop666",
@@ -150,8 +162,8 @@
      "sold": "2k+",
      "shipsFrom": "Johor",
      "overseas": false,
-     "notes": "Sedan size, 3M or 3XL: ask the seller. Product page 2026-12-26: ShopeeVIP price after voucher, shown before choosing a size.",
-     "tag": "PICK",
+     "notes": "Silver 3-layer cover. Select: 3M (Sedan), 450 x 175 x 150 cm. The title says cotton but the description says nylon and PEVA. Product page 2026-12-27: ShopeeVIP price after voucher, shown before choosing a size.",
+     "tag": "ALT",
      "checked": "2026-12-27"
     }
    ],
@@ -160,15 +172,20 @@
   {
    "name": "Key cover (Silicone cover for the Saga VVT flip key)",
    "qty": 1,
-   "notes": "Check it against your own key before ordering.",
+   "notes": "For the folding key. Select Black.",
    "verdict": "consider",
    "priority": "nice",
-   "summary": "Made for the flip key, not the keyless remote. Shop 9 years old with a 100% response rate.",
+   "summary": "Proton's MC2 manual shows a folding key with panic, unlock and lock buttons for one of its two key types, which matches the listing photo. Shop 9 years old with a 100% response rate.",
    "cons": [
-    "The title covers 2016-2022, not 2024.",
-    "Buy only if your key folds out and its buttons match the listing photo."
+    "Not for the keyless remote.",
+    "The title covers 2016-2022, so compare the photo with your key before paying."
    ],
-   "sources": [],
+   "sources": [
+    {
+     "title": "Proton Saga owner manual, page 26",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
    "listings": [
     {
      "url": "https://shopee.com.my/product/67586577/6764371335",
