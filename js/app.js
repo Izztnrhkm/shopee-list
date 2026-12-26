@@ -48,6 +48,7 @@ const state = {
   library: null, // research library index, loaded on the Add page
   libraryError: null,
   picked: new Set(),
+  review: null, // the items being gone through: { href, label, ids }, see startReview
 };
 
 const main = document.getElementById('main');
@@ -84,6 +85,8 @@ const ICONS = {
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
   more: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>',
   plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+  next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
+  tick: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>',
   photo: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>',
   refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 10-2.3 5.7"/><path d="M20 4v7h-7"/></svg>',
@@ -176,11 +179,42 @@ function takeImportLink() {
 }
 
 let lastView = '';
+
+// Moves to the screen in the address. Between a list and an item the photo grows into place
+// (View Transitions; other browsers and Reduce Motion just switch).
+function showRoute() {
+  const before = lastView;
+  const [fromView, , fromId] = before.split(':');
+  const to = parseRoute();
+  const itemId = to.view === 'product' ? to.productId : fromId;
+  const photoOf = () => [...main.querySelectorAll('.review-card .photo, .item .photo')].find((el) => el.dataset.item === itemId);
+  const go = () => {
+    render();
+    if (before === lastView) return;
+    // Back from an item: show the list where that item is, not from the top.
+    const seen = fromView === 'product' && to.view !== 'product'
+      ? [...main.querySelectorAll('[data-item]')].find((el) => el.dataset.item === fromId) : null;
+    if (seen) seen.scrollIntoView({ block: 'center', behavior: 'instant' });
+    else window.scrollTo(0, 0);
+  };
+  const views = [fromView, to.view].sort().join();
+  const from = views === 'list,product' && !document.querySelector('dialog[open]') ? photoOf() : null;
+  if (!from || fx.reducedMotion() || typeof document.startViewTransition !== 'function') { go(); return; }
+  from.style.viewTransitionName = 'item-photo';
+  let target = null;
+  const move = document.startViewTransition(() => {
+    from.style.viewTransitionName = '';
+    go();
+    target = photoOf();
+    if (target) target.style.viewTransitionName = 'item-photo';
+  });
+  move.ready.catch(() => {});
+  move.finished.finally(() => { if (target) target.style.viewTransitionName = ''; });
+}
+
 window.addEventListener('hashchange', () => {
   takeImportLink();
-  const before = lastView;
-  render();
-  if (before !== lastView) window.scrollTo(0, 0);
+  showRoute();
 });
 
 // ---------- data helpers ----------
@@ -219,6 +253,34 @@ function productImage(p) {
   return any ? any.image : '';
 }
 
+// The screen an item was opened from (a list with its filter, or Buy next) fixes the order the
+// item page steps through. It is a snapshot: marking an item bought or changing its priority
+// moves it in the list, but must not change what Next opens.
+function startReview(href, label, products) {
+  state.review = { href, label, ids: products.map((p) => p.id) };
+}
+
+// Where an item sits in the review: { href, label, items, at }.
+function reviewOf(list, product) {
+  if (!state.review || !state.review.ids.includes(product.id)) {
+    // Opened by a link or after a reload: go through its list.
+    const all = productsOf(list.id).sort(listOrder);
+    startReview(listHref(list.id), list.name, product.bought ? all : all.filter((p) => !p.bought));
+  }
+  const items = state.review.ids.map((id) => state.products.find((p) => p.id === id)).filter(Boolean);
+  return { ...state.review, items, at: items.findIndex((p) => p.id === product.id) };
+}
+
+// Bought last, then by group (must, should, nice, not worth buying), oldest first.
+const GROUPS = { ...PRIORITIES, skip: 'Not worth buying' };
+const groupOf = (p) => (isSkip(p) ? 'skip' : priorityOf(p));
+function listOrder(a, b) {
+  const rank = Object.keys(GROUPS);
+  return Number(a.bought) - Number(b.bought)
+    || rank.indexOf(groupOf(a)) - rank.indexOf(groupOf(b))
+    || (a.createdAt || 0) - (b.createdAt || 0);
+}
+
 function sellerLine(l) {
   if (!l) return '';
   const parts = [];
@@ -242,10 +304,10 @@ function boughtPatch(bought) {
     : { bought: false, boughtBy: null, boughtAt: null };
 }
 
-function photo(src, cls = '', alt = '') {
-  const box = h('div', { class: `photo ${cls}`.trim() });
+function photo(src, cls = '', alt = '', itemId = null) {
+  const box = h('div', { class: `photo ${cls}`.trim(), dataset: itemId ? { item: itemId } : {} });
   if (src) {
-    const img = h('img', { src, alt, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+    const img = h('img', { src, alt, loading: cls === 'hero' ? 'eager' : 'lazy', decoding: cls === 'hero' ? 'sync' : 'async', referrerpolicy: 'no-referrer' });
     img.addEventListener('error', () => box.replaceChildren(icon('photo')), { once: true });
     box.append(img);
   } else {
@@ -294,12 +356,30 @@ function render() {
   const focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.keep : null;
 
   const entering = lastView !== prevView;
-  main.className = `container${route.view === 'list' || route.view === 'product' || route.view === 'add' ? ' has-totalbar' : ''}`;
+  // Same screen again: keep the opened details open. The photo strip also keeps its scroll
+  // position from one item to the next.
+  const opened = entering ? [] : [...main.querySelectorAll('details[data-panel][open]')].map((d) => d.dataset.panel);
+  const railBefore = main.querySelector('.rail');
+  const railLeft = railBefore ? railBefore.scrollLeft : null;
+
+  main.className = `container${route.view === 'list' || route.view === 'product' || route.view === 'add' ? ' has-totalbar' : ''}${route.view === 'list' || route.view === 'product' || route.view === 'lists' ? ' wide' : ''}`;
+  document.body.classList.toggle('reviewing', route.view === 'product');
   if (entering) {
-    view.classList.add('enter');
-    view.addEventListener('animationend', () => view.classList.remove('enter'), { once: true });
+    // From item to item the card slides the way you are going.
+    const ids = state.review ? state.review.ids : [];
+    const [was, , wasId] = prevView.split(':');
+    const step = was === 'product' && route.view === 'product' ? ids.indexOf(route.productId) - ids.indexOf(wasId) : 0;
+    view.classList.add('enter', ...(step ? [step > 0 ? 'to-next' : 'to-prev'] : []));
+    setTimeout(() => view.classList.remove('enter', 'to-next', 'to-prev'), 1100);
   }
   main.replaceChildren(view);
+  main.querySelectorAll('details[data-panel]').forEach((d) => { if (opened.includes(d.dataset.panel)) d.open = true; });
+  const rail = main.querySelector('.rail');
+  if (rail && rail.offsetParent) {
+    if (railLeft !== null) rail.scrollLeft = railLeft;
+    const cell = rail.querySelector('[aria-current]');
+    if (cell) rail.scrollTo({ left: cell.offsetLeft - (rail.clientWidth - cell.offsetWidth) / 2, behavior: railLeft === null || !entering ? 'instant' : 'smooth' });
+  }
   if (entering) {
     main.querySelectorAll('[data-count]').forEach((el) => fx.countUp(el, Number(el.dataset.count), formatRM));
   }
@@ -309,7 +389,7 @@ function render() {
   });
   if (focused) {
     const el = main.querySelector(`[data-keep="${focused}"]`);
-    if (el) el.focus();
+    if (el) el.focus({ preventScroll: true });
   }
 
   if (state.pendingJoin && state.user && (state.loaded || state.needsHousehold)) {
@@ -442,27 +522,23 @@ function listsView() {
     const items = productsOf(list.id);
     const bought = items.filter((p) => p.bought).length;
     const remaining = sumEstimates(items.filter((p) => !p.bought));
-    const thumbs = items.filter((p) => !p.bought && !isSkip(p)).slice(0, 3);
+    const cover = [...items].sort(listOrder).find(productImage);
     return h('a', { class: 'card list-card', href: listHref(list.id) },
-      h('div', { class: 'thumbs', 'aria-hidden': 'true' },
-        (thumbs.length ? thumbs : [{}]).map((p) => photo(p.id ? productImage(p) : '', 'xs'))),
+      photo(cover ? productImage(cover) : '', 'tile'),
       h('div', { class: 'main' },
         h('span', { class: 'name' }, list.name),
         h('span', { class: 'muted small' },
-          `${items.length} item${items.length === 1 ? '' : 's'}`, bought ? ` · ${bought} bought` : '')),
-      remaining.total > 0
-        ? h('div', { class: 'side' }, h('span', { class: 'amount' }, formatRM(remaining.total)), h('span', { class: 'muted tiny' }, 'to buy'))
-        : null,
+          `${items.length} item${items.length === 1 ? '' : 's'}`, bought ? ` · ${bought} bought` : ''),
+        remaining.total > 0 ? h('span', { class: 'muted small' }, formatRM(remaining.total)) : null),
     );
   });
 
-  return h('div', { class: 'stack' },
+  return h('div', { class: 'stack home' },
     h('h1', { class: 'page-title' }, 'Your lists'),
     h('div', { class: 'hero-cta' },
-      h('a', { class: 'btn primary big block', href: '#/add' }, icon('plus'), 'Add from Claude'),
-      h('button', { class: 'btn outline block', type: 'button', onClick: () => askClaudeDialog() }, icon('spark'), 'Ask Claude to research'),
-      h('p', {}, 'Add research that is ready, or ask Claude for new research')),
-    h('div', { class: 'summary-cards' },
+      h('a', { class: 'btn primary', href: '#/add' }, icon('plus'), 'Add from Claude'),
+      h('button', { class: 'btn', type: 'button', 'aria-label': 'Ask Claude to research', onClick: () => askClaudeDialog() }, icon('spark'), 'Ask Claude')),
+    must.length || sale.length ? h('div', { class: 'summary-cards' },
       h('a', { class: 'card summary-card', href: '#/next' },
         h('span', { class: 'kicker' }, 'Buy next'),
         h('span', { class: 'big-num', 'data-count': sumEstimates(must).total }, formatRM(sumEstimates(must).total)),
@@ -472,11 +548,8 @@ function listsView() {
       h('a', { class: 'card summary-card sale', href: '#/next/sale' },
         h('span', { class: 'kicker' }, `${next.label} sale`),
         h('span', { class: 'big-num', 'data-count': sumEstimates(sale).total }, formatRM(sumEstimates(sale).total)),
-        h('span', { class: 'muted' }, `${sale.length} item${sale.length === 1 ? '' : 's'}, ${next.days === 0 ? 'today' : `in ${next.days} day${next.days === 1 ? '' : 's'}`}`))),
-    h('div', { class: 'row-between' },
-      h('h2', { style: 'font-size: 17px' }, `${lists.length} list${lists.length === 1 ? '' : 's'}`),
-      h('span', { class: 'muted small' }, 'Recently changed first')),
-    cards.length ? h('div', { class: 'stack tight' }, cards)
+        h('span', { class: 'muted' }, `${sale.length} item${sale.length === 1 ? '' : 's'}, ${next.days === 0 ? 'today' : `in ${next.days} day${next.days === 1 ? '' : 's'}`}`))) : null,
+    cards.length ? h('div', { class: 'list-grid' }, cards)
       : h('div', { class: 'card empty' }, h('p', {}, 'No lists yet. Tap Add from Claude, or make an empty list below.')),
     h('div', { class: 'secondary-actions' },
       h('button', { class: 'btn ghost small', type: 'button', onClick: newListDialog }, 'New empty list'),
@@ -504,15 +577,12 @@ function listView(listId) {
   const list = state.lists.find((l) => l.id === listId);
   if (!list) return notFound('This list no longer exists.');
 
-  const items = productsOf(listId)
-    .sort((a, b) => Number(a.bought) - Number(b.bought)
-      || ['must', 'should', 'nice'].indexOf(priorityOf(a)) - ['must', 'should', 'nice'].indexOf(priorityOf(b))
-      || (a.createdAt || 0) - (b.createdAt || 0));
+  const items = productsOf(listId).sort(listOrder);
   const open = items.filter((p) => !p.bought);
   const next = nextSale();
   const filters = {
     buy: { label: `To buy ${open.length}`, test: (p) => !p.bought },
-    must: { label: `Must-have ${open.filter(isMust).length}`, test: isMust },
+    must: { label: `Must ${open.filter(isMust).length}`, test: isMust },
     sale: { label: `${next.label} sale ${open.filter(isSale).length}`, test: isSale },
     bought: { label: `Bought ${items.length - open.length}`, test: (p) => p.bought },
   };
@@ -521,7 +591,22 @@ function listView(listId) {
   const researched = items.map((p) => p.research && p.research.researchedAt).filter(Boolean).sort().pop();
   const boughtByOther = items.filter((p) => p.bought && p.boughtBy && p.boughtBy.uid && p.boughtBy.uid !== (state.user && state.user.uid));
 
-  const rows = shown.map((p) => itemRow(listId, p));
+  startReview(listHref(listId), list.name, shown);
+
+  // Headings carry the priority, so the rows don't have to repeat it. Bought items need none.
+  const keys = state.filter === 'bought' ? ['bought'] : Object.keys(GROUPS);
+  const sections = keys.map((key) => {
+    const group = key === 'bought' ? shown : shown.filter((p) => groupOf(p) === key);
+    if (!group.length) return null;
+    const rows = h('ul', { class: 'items' }, group.map((p) => itemRow(listId, p)));
+    if (key === 'bought') return rows;
+    const sum = sumEstimates(group).total;
+    return h('section', { class: 'stack tight' },
+      h('div', { class: 'group-head' },
+        h('h2', {}, GROUPS[key], ' ', h('span', { class: 'muted' }, group.length)),
+        sum > 0 ? h('span', { class: 'muted' }, formatRM(sum)) : null),
+      rows);
+  });
 
   const more = () => menuDialog(list.name, [
     menuButton('Ask Claude to research for this list', () => askClaudeDialog(list.name)),
@@ -538,9 +623,8 @@ function listView(listId) {
   ]);
 
   const todo = sumEstimates(open);
-  const mustTotal = sumEstimates(open.filter(isMust));
 
-  return h('div', { class: 'stack' },
+  return h('div', { class: 'stack one-list' },
     h('div', { class: 'nav-row' },
       h('a', { class: 'back', href: '#/' }, icon('back'), 'Lists'),
       h('span', { class: 'spacer' }),
@@ -557,7 +641,7 @@ function listView(listId) {
           type: 'button', 'aria-pressed': String(state.filter === key),
           onClick: () => { state.filter = key; render(); },
         }, f.label))) : null),
-    shown.length ? h('ul', { class: 'items' }, rows)
+    shown.length ? sections
       : h('div', { class: 'card empty' }, h('p', {}, items.length
         ? 'Nothing here for this filter.'
         : 'No items yet. Add research from Claude, or tap the ⋯ menu to add an item yourself.')),
@@ -565,36 +649,31 @@ function listView(listId) {
     h('div', { class: 'totalbar' },
       h('div', { class: 'totalbar-inner' },
         h('div', {}, h('span', { class: 'label' }, 'Still to buy'), h('span', { class: 'value' }, formatRM(todo.total))),
-        h('div', {}, h('span', { class: 'label', style: 'text-align: right' }, 'Must-haves'), h('span', { class: 'value must' }, formatRM(mustTotal.total))))),
+        shown.length ? h('a', { class: 'btn primary', href: productHref(listId, shown[0].id) },
+          shown.length === 1 ? 'Review item' : `Review ${shown.length} items`, icon('next')) : null)),
   );
 }
 
 function itemRow(listId, p) {
-  const listing = pickListing(p);
   const est = productEstimate(p);
   const { short, model } = splitName(p.name);
   const verdict = p.research && p.research.verdict;
-  const pri = priorityOf(p);
-  const why = firstSentence(p.research && p.research.summary) || firstSentence(p.notes);
-  const meta = [model, sellerLine(listing)].filter(Boolean).join(' · ') || ((p.listings || []).length ? '' : 'No listings yet');
+  const why = firstSentence(p.research && p.research.summary) || firstSentence(p.notes) || model
+    || ((p.listings || []).length ? '' : 'No listings yet');
   const next = nextSale();
 
   const chips = [];
-  if (!p.bought) chips.push(h('span', { class: `chip${pri === 'must' ? ' must' : ''}` }, PRIORITIES[pri]));
-  if (verdict) chips.push(h('span', { class: `chip ${verdict}` }, VERDICTS[verdict]));
-  if (p.saleDay && !p.bought) chips.push(h('span', { class: 'chip sale' }, next.label));
+  if (verdict && !p.bought) chips.push(h('span', { class: `chip ${verdict}` }, VERDICTS[verdict]));
+  if (p.saleDay && !p.bought) chips.push(h('span', { class: 'chip sale' }, `${next.label} sale`));
   if (p.bought) chips.push(h('span', { class: 'chip' }, `Bought${p.boughtBy && p.boughtBy.name ? ` by ${p.boughtBy.name.split(' ')[0]}` : ''}`));
 
-  return h('li', { class: `card item${p.bought ? ' bought' : ''}` },
+  return h('li', { class: `card item${p.bought ? ' bought' : ''}`, dataset: { item: p.id } },
     h('a', { class: 'item-link', href: productHref(listId, p.id) },
-      photo(productImage(p), '', ''),
+      photo(productImage(p), 'tile', '', p.id),
       h('span', { class: 'item-text' },
-        h('span', { class: 'item-top' },
-          h('span', { class: 'item-name' }, short, p.qty > 1 ? ` ×${p.qty}` : ''),
-          est !== null ? h('span', { class: 'item-price' }, formatRM(est)) : null),
-        meta ? h('span', { class: 'item-meta' }, meta) : null,
-        why ? h('span', { class: 'item-why' }, why) : null,
-        h('span', { class: 'chips' }, chips))),
+        h('span', { class: 'item-name' }, short, p.qty > 1 ? ` ×${p.qty}` : ''),
+        h('span', { class: 'chips' }, est !== null ? h('span', { class: 'item-price' }, formatRM(est)) : null, chips),
+        why ? h('span', { class: 'item-why' }, why) : null)),
     h('button', {
       class: 'tick', type: 'button', 'aria-pressed': String(!!p.bought), 'data-sound': 'none',
       'aria-label': `${p.bought ? 'Mark not bought' : 'Mark bought'}: ${p.name}`,
@@ -638,6 +717,60 @@ function recheckRequest(listName, products) {
 
 // ----- one product -----
 
+// Next and Previous replace the current entry, so the phone's Back goes to the list, not
+// through every item already seen.
+function stepLink(href, attrs, ...children) {
+  return h('a', {
+    href,
+    ...attrs,
+    onClick: (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
+      location.replace(href);
+    },
+  }, ...children);
+}
+
+// Left and right arrows step through the items on a keyboard.
+document.addEventListener('keydown', (e) => {
+  if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || document.querySelector('dialog[open]')) return;
+  if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+  if (e.target.closest && e.target.closest('input, textarea, select, [role="radiogroup"]')) return;
+  const link = main.querySelector(`[data-step="${e.key === 'ArrowLeft' ? 'prev' : 'next'}"]`);
+  if (link) { e.preventDefault(); link.click(); }
+});
+
+// Swipe left for the next item, right for the one before. Starts away from the screen's edges,
+// which belong to the phone's own back gesture.
+function swipeable(el) {
+  let from = null;
+  el.addEventListener('touchstart', (e) => {
+    const t = e.touches[0];
+    from = e.touches.length === 1 && t.clientX > 28 && t.clientX < window.innerWidth - 28 ? { x: t.clientX, y: t.clientY } : null;
+  }, { passive: true });
+  el.addEventListener('touchend', (e) => {
+    if (!from) return;
+    const dx = e.changedTouches[0].clientX - from.x;
+    const dy = e.changedTouches[0].clientY - from.y;
+    from = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    const link = main.querySelector(`[data-step="${dx < 0 ? 'next' : 'prev'}"]`);
+    if (link) link.click();
+  }, { passive: true });
+  el.addEventListener('touchcancel', () => { from = null; }, { passive: true });
+  return el;
+}
+
+// A closed row on the item page: a title, a short hint, and the details behind a tap.
+function panel(key, title, hint, ...children) {
+  return h('details', { class: 'panel', dataset: { panel: key } },
+    h('summary', { dataset: { keep: `panel-${key}` } },
+      h('span', { class: 'panel-title' }, title),
+      hint ? h('span', { class: 'panel-hint' }, hint) : null,
+      icon('next')),
+    h('div', { class: 'panel-body' }, children));
+}
+
 function productView(listId, productId) {
   const list = state.lists.find((l) => l.id === listId);
   const product = state.products.find((p) => p.id === productId && p.listId === listId);
@@ -649,6 +782,9 @@ function productView(listId, productId) {
   const pri = priorityOf(product);
   const next = nextSale();
   const pick = pickListing(product);
+  const review = reviewOf(list, product);
+  const before = review.items[review.at - 1];
+  const after = review.items[review.at + 1];
 
   const listings = [...(product.listings || [])].sort((a, b) => {
     if (a.id === product.chosenListingId) return -1;
@@ -674,113 +810,153 @@ function productView(listId, productId) {
 
   const chips = [];
   if (r && r.verdict) chips.push(h('span', { class: `chip big ${r.verdict}` }, VERDICTS[r.verdict]));
-  chips.push(h('span', { class: `chip big${pri === 'must' ? ' must' : ''}` }, PRIORITIES[pri]));
-  if (product.saleDay) chips.push(h('span', { class: 'chip big sale' }, next.label));
+  if (product.saleDay) chips.push(h('span', { class: 'chip big sale' }, `${next.label} sale`));
   if (qty > 1) chips.push(h('span', { class: 'chip big' }, `Qty ${qty}`));
+  if (product.bought) chips.push(h('span', { class: 'chip big' }, `Bought${product.boughtBy && product.boughtBy.name ? ` by ${product.boughtBy.name.split(' ')[0]}` : ''}`));
 
-  const bullets = (items, cls) => (items && items.length
-    ? h('ul', { class: `bullets ${cls}` }, items.map((s) => h('li', {}, s))) : null);
+  // The short version stays on the card; anything cut from it is under "Full research".
+  const summary = (r && r.summary) || '';
+  const pros = (r && r.pros) || [];
+  const cons = (r && r.cons) || [];
+  const reason = summary.length <= 200 ? summary : firstSentence(summary, 200);
+  const watch = cons.slice(0, 2);
+  if (pick && pick.overseas) watch.push('Ships from overseas');
+  if (pick && pick.dropped) watch.push('This listing is not in the latest research');
 
-  const why = (r && (r.summary || (r.pros && r.pros.length) || (r.cons && r.cons.length))) || product.notes
-    ? h('section', { class: 'card pad why' },
-      h('h2', { class: 'section-label', style: 'padding: 0 0 8px' }, r && r.summary ? "Why it's the pick" : 'Notes'),
-      r && r.summary ? h('p', { class: 'summary-text' }, r.summary) : null,
-      product.notes ? h('p', { class: 'muted small' }, r && r.summary ? `Note: ${product.notes}` : product.notes) : null,
-      (r && ((r.pros && r.pros.length) || (r.cons && r.cons.length)))
-        ? h('div', { class: 'pros-cons' },
-          r.pros && r.pros.length ? h('div', {}, h('h3', {}, 'Good'), bullets(r.pros, 'pros')) : null,
-          r.cons && r.cons.length ? h('div', {}, h('h3', {}, 'Watch out'), bullets(r.cons, 'cons')) : null)
-        : null,
-      r && r.sources && r.sources.length
-        ? h('details', { class: 'sources' },
-          h('summary', {}, `Sources (${r.sources.length})${r.researchedAt ? ` · researched ${formatDate(r.researchedAt)}` : ''}`),
-          h('ul', {}, r.sources.filter((s) => cleanUrl(s.url)).map((s) => h('li', {},
-            h('a', { href: cleanUrl(s.url), target: '_blank', rel: 'noopener noreferrer' }, s.title || new URL(s.url).hostname)))))
-        : (r && r.researchedAt ? h('p', { class: 'muted tiny', style: 'margin-top: 8px' }, `Researched ${formatDate(r.researchedAt)}`) : null))
-    : null;
+  const bullets = (items, cls) => h('ul', { class: `bullets ${cls}` }, items.map((s) => h('li', {}, s)));
+  const sources = ((r && r.sources) || []).filter((s) => cleanUrl(s.url));
+  const research = [
+    reason !== summary ? h('p', { class: 'summary-text' }, summary) : null,
+    pros.length ? h('div', {}, h('h3', {}, 'Good'), bullets(pros, 'pros')) : null,
+    cons.length > 2 ? h('div', {}, h('h3', {}, 'Watch out'), bullets(cons, 'cons')) : null,
+    sources.length ? h('div', { class: 'sources' }, h('h3', {}, 'Sources'), h('ul', {}, sources.map((s) => h('li', {},
+      h('a', { href: cleanUrl(s.url), target: '_blank', rel: 'noopener noreferrer' }, s.title || new URL(s.url).hostname))))) : null,
+  ].filter(Boolean);
+  const researched = r && r.researchedAt ? `Researched ${formatDate(r.researchedAt)}` : '';
 
-  return h('div', { class: 'stack' },
-    h('div', { class: 'nav-row' },
-      h('a', { class: 'back', href: listHref(listId) }, icon('back'), list.name),
-      h('span', { class: 'spacer' }),
-      h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'More: edit, add listing, delete', onClick: more }, icon('more'))),
-    photo(productImage(product), 'hero', product.name),
-    h('div', { class: 'stack tight' },
-      h('h1', { class: 'item-title' }, short),
-      model ? h('p', { class: 'subtitle' }, model) : null,
-      h('div', { class: 'chips' }, chips)),
-    why,
-    pick ? priceCard(product, pick, list.name) : null,
-    h('section', { class: 'stack tight' },
-      h('h2', { class: 'section-label' }, 'Priority'),
+  const url = pick && cleanUrl(pick.url);
+  const seller = sellerLine(pick);
+
+  const card = h('article', { class: 'review-card' },
+    photo(productImage(product), 'hero', product.name, product.id),
+    h('div', { class: 'review-main' },
+      chips.length ? h('div', { class: 'chips' }, chips) : null,
+      h('div', {},
+        h('h1', { class: 'item-title' }, short),
+        model ? h('p', { class: 'subtitle' }, model) : null),
+      pick ? h('div', {},
+        h('p', { class: 'price-line' },
+          h('span', { class: 'price-now' }, formatRM(listingTotal(pick, qty))),
+          priceChange(pick)),
+        seller ? h('p', { class: 'muted small' }, seller) : null) : null,
+      reason ? h('p', { class: 'summary-text' }, reason) : null,
+      watch.length ? h('div', { class: 'watch' }, h('h2', {}, 'Watch out'), bullets(watch, 'cons')) : null,
+      product.notes ? h('p', { class: 'note' }, h('strong', {}, 'Note: '), product.notes) : null),
+    h('div', { class: 'decide' },
       h('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Priority' },
         Object.entries(PRIORITIES).map(([key, label]) => h('button', {
-          type: 'button', role: 'radio', 'aria-checked': String(pri === key), 'data-sound': 'toggle',
+          type: 'button', role: 'radio', 'aria-checked': String(pri === key), 'data-sound': 'toggle', dataset: { keep: `pri-${key}` },
           onClick: () => { if (product.priority !== key) save(store.updateProduct(product.id, { priority: key })); },
         }, label))),
       h('button', {
-        class: 'switch-row', type: 'button', role: 'switch', 'aria-checked': String(!!product.saleDay), 'data-sound': 'toggle',
+        class: 'switch-row', type: 'button', role: 'switch', 'aria-checked': String(!!product.saleDay), 'data-sound': 'toggle', dataset: { keep: 'sale' },
         onClick: () => save(store.updateProduct(product.id, { saleDay: !product.saleDay })),
       },
-      h('span', {}, h('strong', {}, `Buy on ${next.label} sale`), h('span', { class: 'muted' }, next.days === 0 ? 'The sale is today' : `In ${next.days} day${next.days === 1 ? '' : 's'}. Shows in the sale list.`)),
-      h('span', { class: 'switch', 'aria-hidden': 'true' }))),
-    h('section', { class: 'stack tight' },
-      h('div', { class: 'row-between' },
-        h('h2', { class: 'section-label' }, listings.length ? `${listings.length} listing${listings.length === 1 ? '' : 's'} compared` : 'Listings'),
-        h('button', { class: 'btn ghost small', type: 'button', onClick: () => listingDialog(product) }, icon('plus'), 'Add')),
+      h('span', {}, h('strong', {}, `Buy on ${next.label} sale`), ' ', h('span', { class: 'muted' }, next.days === 0 ? 'today' : `in ${next.days} day${next.days === 1 ? '' : 's'}`)),
+      h('span', { class: 'switch', 'aria-hidden': 'true' }))));
+
+  const details = h('div', { class: 'panels' },
+    research.length ? panel('research', 'Full research', sources.length ? `${sources.length} source${sources.length === 1 ? '' : 's'}` : '',
+      research, researched ? h('p', { class: 'muted tiny' }, researched) : null) : null,
+    panel('listings', listings.length > 1 ? `Compare ${listings.length} listings` : 'Listings', listings.length > 1 ? '' : String(listings.length || 'None yet'),
       listings.length
         ? listings.map((l) => listingCard(product, l, listings))
-        : h('div', { class: 'card empty' }, h('p', {}, 'No listings yet. Find this item on Shopee, copy the link, and add each seller you are considering.'))),
+        : h('p', { class: 'muted small' }, 'Find this item on Shopee, copy the link, and add each seller you are considering.'),
+      h('button', { class: 'btn ghost small', type: 'button', onClick: () => listingDialog(product) }, icon('plus'), 'Add a listing')),
+    pick ? pricePanel(product, pick, list.name, research.length ? '' : researched) : null);
+
+  // Photo strip on wide screens: every item in this review, one click away.
+  const rail = review.items.length > 1 ? h('nav', { class: 'rail', 'aria-label': `Items in ${review.label}` },
+    review.items.map((p) => stepLink(productHref(p.listId, p.id), {
+      class: `rail-item${p.bought ? ' bought' : ''}`, 'aria-current': p.id === product.id ? 'true' : null, dataset: { keep: `rail-${p.id}` },
+    },
+    photo(productImage(p), 'sm'),
+    h('span', { class: 'name' }, splitName(p.name).short),
+    p.bought ? h('span', { class: 'sr-only' }, 'Bought') : null))) : null;
+
+  // Have the next photo ready, so Next shows it at once.
+  if (after && productImage(after)) {
+    const ahead = new Image();
+    ahead.referrerPolicy = 'no-referrer';
+    ahead.src = productImage(after);
+  }
+
+  const pager = (p, dir, label, name) => (p
+    ? stepLink(productHref(p.listId, p.id), { class: 'icon-btn', 'aria-label': `${label}: ${splitName(p.name).short}`, dataset: { step: dir, keep: `pager-${dir}` } }, icon(name))
+    : h('span', { class: 'icon-btn off', 'aria-hidden': 'true' }, icon(name)));
+
+  return h('div', { class: `review${rail ? ' has-rail' : ''}` },
+    h('div', { class: 'nav-row' },
+      h('a', { class: 'back', href: review.href }, icon('back'), h('span', {}, review.label)),
+      h('span', { class: 'spacer' }),
+      review.items.length > 1 ? h('div', { class: 'pager' },
+        pager(before, 'prev', 'Previous', 'back'),
+        h('span', { class: 'count' }, `${review.at + 1} of ${review.items.length}`),
+        pager(after, 'next', 'Next', 'next')) : null,
+      h('button', { class: 'icon-btn', type: 'button', 'aria-label': 'More: edit, add listing, delete', onClick: more }, icon('more'))),
+    rail,
+    swipeable(h('div', { class: 'review-body' }, card, details)),
     h('div', { class: 'bottom-actions' },
       h('div', { class: 'inner' },
+        url
+          ? h('a', { class: 'btn primary big grow', href: url, target: '_blank', rel: 'noopener noreferrer' }, icon('open'), 'Open in Shopee')
+          : h('button', { class: 'btn primary big grow', type: 'button', onClick: () => listingDialog(product, pick || undefined) }, icon('plus'), pick ? 'Add shop link' : 'Add a listing'),
         h('button', {
-          class: `btn big ${product.bought ? '' : 'dark'}`, type: 'button', 'aria-pressed': String(!!product.bought), 'data-sound': 'none',
+          class: 'btn big buy-btn', type: 'button', 'aria-pressed': String(!!product.bought), 'aria-label': 'Bought', 'data-sound': 'none', dataset: { keep: 'bought' },
           onClick: (e) => {
             fx.play(product.bought ? 'unbought' : 'bought');
             if (!product.bought) fx.confetti(e.currentTarget);
             save(store.updateProduct(product.id, boughtPatch(!product.bought)), product.bought ? 'Marked not bought' : 'Marked as bought');
           },
-        }, product.bought
-          ? `Bought${product.boughtBy && product.boughtBy.name ? ` by ${product.boughtBy.name.split(' ')[0]}` : ''} · tap to undo`
-          : 'Mark as bought'))),
+        }, icon('tick'), 'Bought'),
+        after
+          ? stepLink(productHref(after.listId, after.id), { class: 'btn big', 'aria-label': `Next: ${splitName(after.name).short}`, dataset: { keep: 'next' } }, 'Next', icon('next'))
+          : h('a', { class: 'btn big', href: review.href, dataset: { keep: 'next' } }, 'Done'))),
   );
 }
 
-function priceCard(product, pick, listName) {
-  const qty = product.qty || 1;
+// "Up RM 5.00" or "Down RM 5.00" since the research; nothing while the price is unchanged.
+function priceChange(listing) {
+  const hist = historyOf(listing);
+  if (hist.length < 2) return null;
+  const change = Math.round((hist[hist.length - 1].price - hist[0].price) * 100) / 100;
+  if (change === 0) return null;
+  return h('span', { class: `chip big ${change > 0 ? 'up' : 'down'}` }, `${change > 0 ? 'Up' : 'Down'} ${formatRM(Math.abs(change))}`);
+}
+
+function pricePanel(product, pick, listName, researched) {
   const hist = historyOf(pick);
   const first = hist[0];
   const last = hist[hist.length - 1];
   const lowest = hist.reduce((m, p) => (m === null || p.price < m ? p.price : m), null);
-  const change = first && last ? Math.round((last.price - first.price) * 100) / 100 : 0;
   const lastDate = pick.checked && pick.checked !== 'card' ? pick.checked : (last && last.date) || '';
   const age = ageText(lastDate);
 
-  let changeChip;
-  if (hist.length < 2) changeChip = h('span', { class: 'chip big' }, 'No change yet');
-  else if (change === 0) changeChip = h('span', { class: 'chip big' }, 'Same as research day');
-  else changeChip = h('span', { class: `chip big ${change > 0 ? 'up' : 'down'}` }, `${change > 0 ? 'Up' : 'Down'} ${formatRM(Math.abs(change))}`);
-
-  return h('section', { class: 'card pad price-card' },
-    h('div', { class: 'row-between', style: 'align-items: flex-end' },
-      h('div', {},
-        h('span', { class: 'muted tiny', style: 'display: block' }, qty > 1 ? `Pick price ×${qty}` : 'Pick price'),
-        h('span', { class: 'price-now' }, formatRM(listingTotal(pick, qty)))),
-      changeChip),
+  return panel('price', 'Price history', age ? `Checked ${age}` : '',
     h('div', { class: 'price-grid' },
       h('div', {}, h('span', { class: 'muted' }, 'Research day'), h('strong', {}, first ? formatRM(first.price) : '–')),
       h('div', {}, h('span', { class: 'muted' }, 'Lowest seen'), h('strong', {}, lowest !== null ? formatRM(lowest) : '–')),
-      h('div', {}, h('span', { class: 'muted' }, 'Checked'), h('strong', {}, lastDate ? `${formatDate(lastDate, true)}${age ? ` (${age})` : ''}` : '–'))),
+      h('div', {}, h('span', { class: 'muted' }, 'Checked'), h('strong', {}, lastDate ? formatDate(lastDate, true) : '–'))),
     pick.checked === 'card'
       ? h('p', { class: 'muted tiny' }, 'Read from Shopee search results, not the product page. Re-check for the exact price.')
       : null,
+    researched ? h('p', { class: 'muted tiny' }, researched) : null,
     h('div', { class: 'stack tight' },
-      h('button', { class: 'btn outline', type: 'button', onClick: () => recheckDialog(product, pick) }, icon('refresh'), 'Re-check price'),
+      h('button', { class: 'btn', type: 'button', onClick: () => recheckDialog(product, pick) }, icon('refresh'), 'Re-check price'),
       h('button', {
         class: 'btn ghost small', type: 'button',
         onClick: () => copyText(recheckRequest(listName, [product]), 'Copied. Paste it to Claude to re-check.'),
-      }, icon('copy'), 'Copy re-check request for Claude')),
-  );
+      }, icon('copy'), 'Copy re-check request for Claude')));
 }
 
 function listingCard(product, l, all) {
@@ -798,7 +974,18 @@ function listingCard(product, l, all) {
   if (l.overseas) tags.push(h('span', { class: 'chip warn' }, 'Overseas'));
   if (l.dropped) tags.push(h('span', { class: 'chip warn', title: `Research on ${formatDate(l.dropped)} no longer includes this listing` }, 'Not in latest research'));
 
-  return h('div', { class: `card listing${isChosen ? ' is-pick' : ''}` },
+  const more = () => menuDialog(l.shop || 'Listing', [
+    menuButton('Edit listing', () => listingDialog(product, l)),
+    menuButton('Delete listing', () => {
+      if (!confirm(`Delete listing from ${l.shop || 'this seller'}?`)) return;
+      save(store.updateProduct(product.id, {
+        listings: (product.listings || []).filter((x) => x.id !== l.id),
+        chosenListingId: product.chosenListingId === l.id ? null : product.chosenListingId,
+      }), 'Listing deleted');
+    }, 'danger'),
+  ]);
+
+  return h('div', { class: `listing${isChosen ? ' is-pick' : ''}` },
     h('div', { class: 'head' }, h('span', { class: 'chips' }, tags), h('span', { class: 'price' }, formatRM(total))),
     h('span', { class: 'shop' }, l.shop || BADGES[l.badge] || BADGES.none),
     h('span', { class: 'line' }, [
@@ -814,22 +1001,12 @@ function listingCard(product, l, all) {
     l.voucher ? h('span', { class: 'line' }, `Voucher: ${l.voucher}`) : null,
     l.notes ? h('span', { class: 'line' }, l.notes) : null,
     h('div', { class: 'acts' },
-      cleanUrl(l.url) ? h('a', { class: `btn ${isChosen ? 'primary' : ''}`, href: cleanUrl(l.url), target: '_blank', rel: 'noopener noreferrer' }, icon('open'), 'Open in Shopee') : null,
+      cleanUrl(l.url) ? h('a', { class: 'btn', href: cleanUrl(l.url), target: '_blank', rel: 'noopener noreferrer' }, icon('open'), 'Open in Shopee') : null,
       isChosen ? null : h('button', {
         class: 'btn', type: 'button',
         onClick: () => save(store.updateProduct(product.id, { chosenListingId: l.id }), 'Pick changed'),
       }, 'Make pick'),
-      h('button', { class: 'btn ghost', type: 'button', onClick: () => listingDialog(product, l) }, 'Edit'),
-      h('button', {
-        class: 'btn ghost danger', type: 'button',
-        onClick: () => {
-          if (!confirm(`Delete listing from ${l.shop || 'this seller'}?`)) return;
-          save(store.updateProduct(product.id, {
-            listings: (product.listings || []).filter((x) => x.id !== l.id),
-            chosenListingId: product.chosenListingId === l.id ? null : product.chosenListingId,
-          }), 'Listing deleted');
-        },
-      }, 'Delete')),
+      h('button', { class: 'icon-btn', type: 'button', 'aria-label': `More for ${l.shop || 'this listing'}: edit, delete`, onClick: more }, icon('more'))),
   );
 }
 
@@ -849,6 +1026,7 @@ function planView(mode) {
     .map((list) => ({ list, items: picked.filter((p) => p.listId === list.id) }))
     .filter((g) => g.items.length);
   const total = sumEstimates(picked).total;
+  startReview(mode === 'sale' ? '#/next/sale' : '#/next', 'Buy next', groups.flatMap((g) => g.items));
 
   const tabs = h('div', { class: 'segmented', role: 'tablist', 'aria-label': 'View' },
     h('a', { href: '#/next', role: 'tab', 'aria-selected': String(mode !== 'sale'), class: 'seg-link' }, 'Must-haves'),
