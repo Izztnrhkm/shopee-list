@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "lists": [
   {
    "file": "2026-10-26/toothbrush-toothpaste.json",
@@ -151,6 +151,14 @@
    "items": 50,
    "listings": 69,
    "about": "Saga MC2 wash, detailing and car essentials set, RM1169.14 before shipping, plus optional upgrades. Includes the 22\"/17\" wipers. Audited 26 Dec: 22 worth it, 10 consider, 9 skip (41 of 50 items audited).",
+   "group": "Vehicles"
+  },
+  {
+   "file": "2026-12-27/proton-saga-extras.json",
+   "name": "Proton Saga extras",
+   "items": 6,
+   "listings": 6,
+   "about": "Six more optional items that join your Proton Saga list: door visors, door edge strip, trolley, OBD2 scanner, car cover and key cover.",
    "group": "Vehicles"
   },
   {
