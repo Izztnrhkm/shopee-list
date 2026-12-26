@@ -1,0 +1,1380 @@
+{
+ "shopeeList": 1,
+ "list": "Proton Saga",
+ "researchedAt": "2026-12-26",
+ "items": [
+  {
+   "name": "pH-neutral car shampoo (CARPRO Reset intensive pH-balanced shampoo)",
+   "qty": 1,
+   "notes": "Concentrate, so one bottle lasts many washes.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Passes the floor without relaxing. CARPRO calls it a high-concentration pH-neutral shampoo for all vehicle finishes. No wax or gloss enhancers, and retailers give about 1:500 dilution, so cost per wash is low.",
+   "cons": [
+    "CARPRO says it may degrade organic waxes and polymer sealants, so do not overdose it over the spray wax.",
+    "No cheaper shampoo was compared: both brand searches returned almost nothing usable."
+   ],
+   "sources": [
+    {
+     "title": "www.carpro-us.com",
+     "url": "https://www.carpro-us.com/wash/carpro-reset-car-wash-500ml-17oz/"
+    },
+    {
+     "title": "www.carsupplieswarehouse.com",
+     "url": "https://www.carsupplieswarehouse.com/collections/all/products/car-reset-auto-wash"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/20238642/224725242",
+     "shop": "CARPRO Malaysia",
+     "price": 102.0,
+     "rating": 5.0,
+     "ratingCount": 604,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 500ml. Listed price before shop vouchers (strike-through RM118). Listing is titled DEC SALE.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Wash bucket with grit guard (CAREGA Cyclone grit guard with bucket)",
+   "qty": 2,
+   "notes": "One for soap, one for rinsing. Select Small + 14L TP.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Grit drops below the guard instead of going back on the paint.",
+   "cons": [
+    "Price is for ONE bucket with guard.",
+    "Buy 2 (RM71.22 at this price): one soap, one rinse. 14 l is small for a car, so change the rinse water halfway.",
+    "Choose Small + 14L TP; RM11.90 is the insert alone."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/521130730/23155337494",
+     "shop": "CAREGA",
+     "price": 35.61,
+     "rating": 5.0,
+     "ratingCount": 466,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Small 23.5 cm + 14L bucket. Small + 14L TP selected on product page 2026-12-26, after voucher",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Wash mitt for paint (CAREGA plush microfibre wash mitt)",
+   "qty": 2,
+   "notes": "For paint only. Swap it if you drop one.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Same shop as the buckets and sprayer.",
+   "cons": [
+    "Buy 2 for paint, so a dropped one can be swapped.",
+    "The wheel mitt is a third one, listed separately."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/521130730/17991984081",
+     "shop": "CAREGA",
+     "price": 7.5,
+     "rating": 4.9,
+     "ratingCount": 690,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "On product page 2026-12-26",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Wash mitt for wheels (CAREGA plush microfibre wash mitt, kept for wheels only)",
+   "qty": 1,
+   "notes": "A third mitt, for wheels only. Proton's manual warns that brushes can damage alloy wheels.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Soft microfibre instead of a brush, because Proton's manual warns that brushes can damage the alloy surface.",
+   "cons": [
+    "A separate mitt from the paint ones: mark it and never use it on paint.",
+    "A mitt reaches the rim face and spokes but not deep into the barrel; no soft barrel tool was checked.",
+    "Wash cool wheels only."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/521130730/17991984081",
+     "shop": "CAREGA",
+     "price": 7.5,
+     "rating": 4.9,
+     "ratingCount": 690,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "On product page 2026-12-26",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Drying towel (Koot twisted loop drying towel 1200GSM)",
+   "qty": 2,
+   "notes": "Select Purple 60 x 90 cm first and check its price: if one costs no more than two small towels, buy that. RM17.45 is a ShopeeVIP price.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Known-price fallback: two small towels dry a sedan (RM34.90 for 2).",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "Small for a car, so buy 2.",
+    "Price is for one.",
+    "Shop is 21 months old."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1515768157/43869759515",
+     "shop": "Koot Auto Care",
+     "price": 17.45,
+     "rating": 5.0,
+     "ratingCount": 689,
+     "sold": "3k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Blue 40x60cm (assumed cheapest variant, not clicked). On product page 2026-12-26, ShopeeVIP exclusive price (RM49.00 is the struck price)",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Microfibre cloths (MeeGoo 500gsm microfibre towel)",
+   "qty": 6,
+   "notes": "Keep separate colours for paint, interior and wheels.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Strong listing (14.8k ratings). Buying six singles gives a multipack at RM26.94.",
+   "cons": [
+    "Price is for ONE cloth; buy 6.",
+    "Keep separate colours for paint, interior and wheels."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1337454001/27009003993",
+     "shop": "MeeGoo Car",
+     "price": 4.49,
+     "rating": 4.9,
+     "ratingCount": 14800,
+     "sold": "90k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 50x60 cm. On product page 2026-12-26 for 50x60 cm (RM3.90 on 2026-10-28)",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Detailing brush set (VGMOTO detailing brush set)",
+   "qty": 1,
+   "notes": "For emblems, gaps and vents. Not for the alloy wheels.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Air vents, badges, fuel flap and switch surrounds.",
+   "cons": [
+    "RM4.20 may be a promo price.",
+    "Keep it off the alloy wheels (Proton's manual warns against brushes there) and use light pressure on dark paint."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1040101419/27500439274",
+     "shop": "VGMOTO",
+     "price": 4.2,
+     "rating": 4.9,
+     "ratingCount": 1600,
+     "sold": "3k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 5 pcs. On product page 2026-12-26 for 5PCS (RM9.90 also shown)",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Pump foam sprayer (CAREGA 2000 ml pump foam sprayer)",
+   "qty": 1,
+   "notes": "Pre-soak without a pressure washer.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Foams without a washer and shares a parcel with the CAREGA bucket and mitt.",
+   "cons": [
+    "Pump pressure only, so foam is wetter than from a washer. 2 l will probably need a refill to cover a whole sedan."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/521130730/19644860870",
+     "shop": "CAREGA",
+     "price": 21.16,
+     "rating": 4.9,
+     "ratingCount": 300,
+     "sold": "759",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "On product page 2026-12-26, after voucher",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Garden hose reel, 15 m (ISANO stackable hose reel set with accessories, 1/2 inch)",
+   "qty": 1,
+   "notes": "15 m hose on a reel. Select IHRS-6115.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Shop is 7 years old. 1/2 inch hose on a reel, free standing or wall mounted, with fittings.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "The page showed no response rate, only \"within minutes\" for response time.",
+    "The accessories are not itemised, and the fit to your tap and to the Kärcher K2 inlet adapter was not confirmed: ask the seller.",
+    "Choose IHRS-6115 for 15 m; the \"SET KITA\" options are different."
+   ],
+   "sources": [
+    {
+     "title": "www.kaercher.com",
+     "url": "https://www.kaercher.com/my/home-garden/pressure-washers/k2-power-vps-kap-11180010.html"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/252089306/3255380995",
+     "shop": "winnsway.os",
+     "price": 66.0,
+     "rating": 4.9,
+     "ratingCount": 2400,
+     "sold": "10k+",
+     "shipsFrom": "Perak",
+     "overseas": false,
+     "notes": "Select: IHRS-6115 (15 m). Product page opened 2026-12-26: RM66.00 after voucher, shown before choosing a size, so it is assumed to be the 15 m price. The page also lists a 20 m option.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Hose spray gun (TOTAL THWS010301 plastic trigger nozzle, 3-way)",
+   "qty": 1,
+   "notes": "The hose set comes with accessories: ask if it includes a spray nozzle, and skip this if it does.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Low-pressure rinse without starting the washer; also gives a gentle final sheet rinse.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "89 ratings, below the 300 floor, so relaxed (official store).",
+    "Needs a hose and matching quick connectors; avoid the jet setting near the panel."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/262239581/7836987717",
+     "shop": "TOTAL Tools Malaysia Official Store",
+     "price": 16.0,
+     "rating": 4.9,
+     "ratingCount": 89,
+     "sold": "5k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "On product page 2026-12-26",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Nitrile gloves (Top Glove nitrile powder-free gloves, blue)",
+   "qty": 1,
+   "notes": "For the iron remover and other chemicals.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Known Malaysian glove maker, very high sales.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "Sizes S, M, L, XS, XL.",
+    "Response rate 77% is under 80%, accepted as the official store."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/83546331/1546399547",
+     "shop": "Top Glove Official Store",
+     "price": 22.9,
+     "rating": 4.9,
+     "ratingCount": 2900,
+     "sold": "40k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 100 pcs per box (choose size). On product page 2026-12-26 (RM23.90 struck)",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Iron remover (Soft99 Iron Terminator)",
+   "qty": 1,
+   "notes": "Also cleans brake dust off the wheels, so no separate wheel cleaner is needed.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Passes the floor and is much cheaper than the IGL 500ml. Soft99 Japan says pH-balanced and safe on aluminium wheels and car paint. Also cleans the wheels.",
+   "cons": [
+    "Proton manual: brushes can damage alloy wheels, so use a sponge or soft microfibre there.",
+    "Contains ammonium mercaptoacetate: gloves, open air.",
+    "Cool panels only, do not let it dry, rinse well, and test the brakes at low speed afterwards."
+   ],
+   "sources": [
+    {
+     "title": "www.soft99.co.jp",
+     "url": "https://www.soft99.co.jp/en/products/detail/10333/"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/36592523/1580030725",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 36.0,
+     "rating": 4.9,
+     "ratingCount": 1600,
+     "sold": "4k+",
+     "overseas": false,
+     "notes": "Select: 500ml. Page price RM36.00. Price is labelled After Voucher, so the shop voucher must be applied. Was RM37.60 on 2026-10-28. Ships-from did not load today (Selangor in October).",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/145516020/2289092369",
+     "shop": "IGL Coatings Official Store",
+     "price": 62.75,
+     "rating": 4.9,
+     "ratingCount": 593,
+     "sold": "3k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "IGL Ecoclean Iron wheel and rim cleaner. Select: 500ml. Page showed a price range for the sizes; the 500ml price is read from the upper end of that range, not from a variant click. Before shop vouchers. 100ml is RM26.89.",
+     "tag": "ALT",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Clay bar (Soft99 Surface Smoother clay, Dark & Metallic)",
+   "qty": 1,
+   "notes": "Dark paint version. Once or twice a year, kept very wet with shampoo water. Follow the pack.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Official store, passes the floor. No separate lubricant needed: use water with a little of the pH-neutral shampoo.",
+   "cons": [
+    "Dark paint shows marring, so use light pressure and plenty of lubricant.",
+    "Never clay dry, bin the clay if dropped, and wax afterwards.",
+    "Once or twice a year is enough."
+   ],
+   "sources": [
+    {
+     "title": "www.soft99.co.jp",
+     "url": "https://www.soft99.co.jp/en/products/detail/09077/"
+    },
+    {
+     "title": "www.detailgear.co.uk",
+     "url": "https://www.detailgear.co.uk/products/soft99-surface-smoother-clay-bar-100g"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/180497323/5760568911",
+     "shop": "Soft99 Official Store",
+     "price": 26.88,
+     "rating": 5.0,
+     "ratingCount": 488,
+     "sold": "4k+",
+     "overseas": false,
+     "notes": "Select: Dark & Metallic. Page price RM26.88. Price is labelled After Voucher, so the shop voucher must be applied. Was RM32.88 on 2026-10-31. Ships-from did not load today (Pulau Pinang in October).",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Spray wax (Meguiar's Hybrid Ceramic Wax G190526)",
+   "qty": 1,
+   "notes": "Main paint protection.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "October pick re-checked, passes the floor. Spray on after washing, rinse, dry. NAPA lists it as clear coat safe.",
+   "cons": [
+    "Proton manual: wax about every three months, in shade, on cool paint.",
+    "Keep wax off matt black parts, plastic bumpers and rubber strips, so spray it onto a cloth near those.",
+    "For the first application Meguiar's advises spraying after the wash and drying without the second rinse."
+   ],
+   "sources": [
+    {
+     "title": "www.napaonline.com",
+     "url": "https://www.napaonline.com/en/p/NCBG190526"
+    },
+    {
+     "title": "www.meguiarsonline.com",
+     "url": "https://www.meguiarsonline.com/forum/information-station/how-to-articles/68257-how-to-use-meguiar-s-new-hybrid-ceramic-wax"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/36592523/10528423725",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 93.0,
+     "rating": 5.0,
+     "ratingCount": 1300,
+     "sold": "9k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 768ml. Page price RM93.00. Price is labelled After Voucher, so the shop voucher must be applied. Was RM91.12 on 2026-10-28.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Dashboard UV protectant (IGL Ecoshine Dash)",
+   "qty": 1,
+   "notes": "Low sheen, not fully matte.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Passes the floor. Water-based, for vinyl, plastic, leather and trim. IGL says low-gloss finish, no sticky or shiny residue, with a UV absorber. SDS pH 7 to 8, in line with the manual's neutral, water-based rule.",
+   "cons": [
+    "Apply with a soft cloth.",
+    "IGL says low-gloss, not matte, and lasts only about 2 weeks per application.",
+    "Keep it off the steering wheel, pedals and glass."
+   ],
+   "sources": [
+    {
+     "title": "iglcoatings.com",
+     "url": "https://iglcoatings.com/products/ecoshine-dash/"
+    },
+    {
+     "title": "iglcoatings.com",
+     "url": "https://iglcoatings.com/wp-content/uploads/2025/05/Ecoshine-Dash_V3_051124.pdf"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/145516020/2311726557",
+     "shop": "IGL Coatings Official Store",
+     "price": 41.83,
+     "rating": 4.9,
+     "ratingCount": 952,
+     "sold": "4k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 500ml. Page showed RM17.93 to RM41.83 for the 100ml and 500ml sizes; the 500ml price is read from the upper end, not from a variant click. Before shop vouchers.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/23171084/21378124165",
+     "shop": "skideas",
+     "price": 109.0,
+     "rating": 5.0,
+     "ratingCount": 144,
+     "sold": "433",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "303 Automotive Protectant. Select: 16oz / 473ml. Page price RM109.00. Price is labelled After Voucher, so the shop voucher must be applied.",
+     "tag": "ALT",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Fabric seat cleaner (Koch-Chemie Pol Star Po textile, leather and Alcantara cleaner)",
+   "qty": 1,
+   "notes": "For the fabric seats. Vacuum first, then work in the diluted cleaner and wipe up.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "pH 7 on the maker's data sheet, which meets the neutral cleaner advice in Proton's manual. Shop is 10 years old.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "159 ratings, below the usual 300.",
+    "Only 3 bottles were in stock.",
+    "Dilute 1:5 to 1:20, test a hidden spot, and do not soak the seat foam.",
+    "A 250 ml bottle was RM62.00 on the search page."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    },
+    {
+     "title": "www.koch-chemie.com",
+     "url": "https://www.koch-chemie.com/pdf/datasheet/Pol_Star_en.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/23171084/11491662096",
+     "shop": "skideas",
+     "price": 94.0,
+     "rating": 5.0,
+     "ratingCount": 159,
+     "sold": "482",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 1000ml. Read on the product page 2026-12-26 after the shop voucher; RM95.00 before.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/145516020/2288434116",
+     "shop": "IGL Coatings Official Store",
+     "price": 32.87,
+     "rating": 5.0,
+     "ratingCount": 834,
+     "sold": "6k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "IGL Ecoclean Interior cleaner (seat cleaner). Listed at pH 11; Proton's manual asks for a neutral cleaner.",
+     "tag": "CHEAPER_BUT",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Tyre dressing (IGL Ecoshine Tyre dressing, water-based)",
+   "qty": 1,
+   "notes": "Sidewalls only, never the tread.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Passes the floor. Official store listing says water-based, solvent-free, pH 7, no sling.",
+   "cons": [
+    "Sidewall only, never the tread or brake discs.",
+    "Apply with a sponge and let it dry before driving."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/145516020/2289213312",
+     "shop": "IGL Coatings Official Store",
+     "price": 32.87,
+     "rating": 5.0,
+     "ratingCount": 659,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 500ml. Page showed a price range for the sizes; the 500ml price is read from the upper end of that range, not from a variant click. Before shop vouchers. 100ml is RM14.94.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/36592523/2061310907",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 72.0,
+     "rating": 4.9,
+     "ratingCount": 515,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Meguiar's Endurance Tire Gel. October price, not reopened today.",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Applicator pads (Round microfibre applicator pad, 1 pc)",
+   "qty": 3,
+   "notes": "Two for wax, one marked for tyres.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Cheap and soft for wax or sealant on gloss paint.",
+   "cons": [
+    "Price is for ONE piece.",
+    "Buy 3: two for wax, one marked for tyres only.",
+    "Keep wax off matt black parts, plastic bumpers and rubber strips (Proton's manual)."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/23171084/14277836561",
+     "shop": "skideas",
+     "price": 2.5,
+     "rating": 5.0,
+     "ratingCount": 457,
+     "sold": "3k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "On product page 2026-12-26, one piece",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Floor mats (Upgraded TPE 3D car mat, black, 3 pieces)",
+   "qty": 1,
+   "notes": "Ask the seller to confirm the MC2 cut before ordering.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "The listing has a Saga 2016-2026 option, so 2024 is covered. Passes the floor: 5.0 from 1.1k ratings, 7-year-old shop, 86% response. RM7 less than the similar ginaconcept mat, whose option stops at 2023.",
+   "cons": [
+    "Unbranded.",
+    "The price shown was read before clicking the Saga option, so confirm it at checkout.",
+    "The 2016-2026 option also spans the new MC3, so ask the seller to confirm the MC2 cut.",
+    "Remove the old driver mat: never stack mats, and check the pedals move freely.",
+    "The mat arrives folded and needs time to flatten."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/172449253/25011602874",
+     "shop": "lowestpricereadystockstore",
+     "price": 69.8,
+     "rating": 5.0,
+     "ratingCount": 1100,
+     "sold": "10k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Saga 2016-2026. Product page opened 2026-12-26. Shown as after voucher; RM3, RM6 and RM10 shop vouchers were displayed.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Front wiper set 22\"+17\" (Bosch Advantage BA2217)",
+   "qty": 1,
+   "notes": "Fits Saga MC2 (3rd gen, 2016-2025): driver 22\", passenger 17\", U-hook arm. Not for the all-new Saga MC3 launched Nov 2025.",
+   "verdict": "buy",
+   "image": "https://down-my.img.susercontent.com/file/my-11134207-7r991-lzty0wiux5k032",
+   "summary": "Genuine Bosch Advantage pair in the exact 22\"/17\" U-hook size for the Saga MC2, RM21.90 from an 8-year-old parts shop with 9.7k ratings. Step up to Bosch Clear Advantage (RM43.15, Bosch official) if you want a quieter flat blade.",
+   "pros": [
+    "Exact Saga MC2 size and arm type",
+    "Genuine Bosch, 4.9 from 9.7k ratings",
+    "Cheapest listing that passes the quality floor"
+   ],
+   "cons": [
+    "Conventional frame blade, not a flat blade",
+    "Natural rubber wears faster than silicone in hot weather",
+    "Not a Mall store (Mall copy is RM2.10 more)"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Official Store listing: Saga VVT 22\"/17\" year 2016-present",
+     "url": "https://shopee.com.my/product/277991182/4556380606"
+    },
+    {
+     "title": "auto2u: Saga BLM/FL/FLX/VVT Bosch set 22/17, U-hook only",
+     "url": "https://auto2u.my/product/proton-saga-blm-fl-flx-vvt-bosch-windshield-wiper-set-22-17/"
+    },
+    {
+     "title": "Dinamik Autohaus: Bosch Advantage BA2217 for Saga VVT 2016 to present",
+     "url": "https://www.automotivespareparts.my/product/proton-saga-blm-fl-flx-vvt-car-front-windscreen-wiper-size-22-17-inch-1-pair-bosch-advantage-ba2217-wiper/"
+    },
+    {
+     "title": "Bosch aftermarket: Advantage vs Clear Advantage vs Aerotwin",
+     "url": "https://ap.boschaftermarket.com/sg/en/parts/wiper-blades/"
+    },
+    {
+     "title": "Kamatto: Saga VVT silicone wiper, RM79.90 on own site",
+     "url": "https://kamatto.my/products/kamatto-wiper-proton-saga-vvt-2016-present"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/115939874/2285882088",
+     "shop": "Automotive Spare Parts",
+     "price": 21.9,
+     "rating": 4.9,
+     "ratingCount": 9800,
+     "sold": "20k+",
+     "badge": "none",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "RM6 off shop voucher shown",
+     "notes": "Bosch Advantage BA2217, 1 pair 22\"+17\", U-hook. Shop 8 years old, 92% response, 16 one-star reviews. Not a Mall store, so check the Bosch box and part number on arrival. Verified 2026-10-28: shop 8 yrs, 93% response.",
+     "tag": "PICK",
+     "checked": "2026-12-26",
+     "image": "https://down-my.img.susercontent.com/file/my-11134207-7r991-lzty0wiux5k032"
+    },
+    {
+     "url": "https://shopee.com.my/product/277991182/5768662095",
+     "shop": "Bosch Autoparts Official Store",
+     "price": 43.15,
+     "rating": 5.0,
+     "ratingCount": "1.2k",
+     "sold": "3k+",
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "RM2 off shop voucher",
+     "notes": "Step-up: Bosch Clear Advantage flat blade set 22\"/17\" for Saga BLM/FL/FLX/VVT, U-hook. List price RM67.00. Even pressure along the blade, quieter at highway speed.",
+     "tag": "ALT",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/my-11134207-820l6-mmjzznbj15ae20"
+    },
+    {
+     "url": "https://shopee.com.my/product/169430212/2714535789",
+     "shop": "Rocketman Auto Supplies",
+     "price": 24.0,
+     "rating": 5.0,
+     "ratingCount": "1.5k",
+     "sold": "10k+",
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price is after shop voucher",
+     "notes": "Same Bosch Advantage 22\"+17\" from a Mall shop (7 years, 100% response) for RM2.10 more. Description also mentions 22\"+16\" for other models, so confirm the 22/17 set when ordering.",
+     "tag": "",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/sg-11134201-23010-64bvkepv89lvb9"
+    },
+    {
+     "url": "https://shopee.com.my/product/277991182/3166297978",
+     "shop": "Bosch Autoparts Official Store",
+     "price": 30.27,
+     "rating": 4.9,
+     "ratingCount": "464",
+     "sold": "1k+",
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "RM2 off shop voucher",
+     "notes": "Bosch Advantage 22\"/17\" for Saga VVT from Bosch's own store. List price RM47.00. Pay RM8.37 more than the pick for buying direct from Bosch.",
+     "tag": "",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/my-11134207-820lf-mmjzq7ut6ih078"
+    },
+    {
+     "url": "https://shopee.com.my/product/478188920/18185174192",
+     "shop": "Kamatto Official Store",
+     "price": 70.0,
+     "rating": 4.9,
+     "ratingCount": "2.1k",
+     "sold": "3k+",
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price is after shop voucher; Kamatto's own site shows RM79.90",
+     "notes": "Hydrophobic silicone wiper made for Saga VVT 2016-present. Silicone lasts longer in Malaysian heat, but this is a local brand and the water-repellent claims are the maker's own.",
+     "tag": "",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/my-11134201-7rask-m0ws67f3yikt77"
+    },
+    {
+     "url": "https://shopee.com.my/product/277991182/4556380606",
+     "shop": "Bosch Autoparts Official Store",
+     "price": 93.0,
+     "rating": 4.9,
+     "ratingCount": "349",
+     "sold": "792",
+     "badge": "mall",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "Price is after RM2 voucher",
+     "notes": "Bosch Aerotwin Retrofit 22\"/17\" for Saga VVT 2016-present. Bosch's top flat blade, but over 2x the Clear Advantage price for a small real-world gain.",
+     "tag": "",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/my-11134207-820l7-mmlhlv7wwmx1c8"
+    },
+    {
+     "url": "https://shopee.com.my/product/1307517496/29909743467",
+     "shop": "ridzcar",
+     "price": 34.9,
+     "rating": 4.9,
+     "ratingCount": "631",
+     "sold": "4k+",
+     "badge": "none",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "",
+     "notes": "Sold as 'Original HKS silicone, Made in Japan' with 1-year warranty. Fails: genuine HKS Super Wiper costs far more than RM17 a blade, and the shop is only 27 months old with 84% response, so it can't be verified as genuine.",
+     "tag": "CHEAPER_BUT",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/my-11134207-7r98x-lzlek4vtrluob1"
+    },
+    {
+     "url": "https://shopee.com.my/product/191002734/7324171984",
+     "shop": "99automart",
+     "price": 21.0,
+     "rating": 4.9,
+     "ratingCount": "988",
+     "sold": "1k+",
+     "badge": "none",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "voucher": "",
+     "notes": "'Supreme' silicone wiper 17\"+22\". Fails: shop response rate only 40%, and the brand can't be checked.",
+     "tag": "CHEAPER_BUT",
+     "checked": "2026-10-28",
+     "image": "https://down-my.img.susercontent.com/file/b3cebb6d288e584a56427d38b40e09b8"
+    }
+   ],
+   "priority": "must"
+  },
+  {
+   "name": "Tyre inflator (Xiaomi Electric Air Pump 2 Pro)",
+   "qty": 1,
+   "notes": "Set the pressure printed on the driver's door-jamb label.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Suits car tyres: Xiaomi rates it to 150 PSI, has a Car mode, and claims a flat 205/55 tyre takes about 3.5 minutes.",
+   "cons": [
+    "Not a Xiaomi official store.",
+    "Runs on its own battery charged over USB, so keep it charged and out of a hot parked car.",
+    "Tyres are 185/55 R15.",
+    "Set the pressure from the label on the door jamb; the manual prints no figure."
+   ],
+   "sources": [
+    {
+     "title": "www.mi.com",
+     "url": "https://www.mi.com/my/product/xiaomi-portable-electric-air-compressor-2-pro/specs/"
+    },
+    {
+     "title": "paultan.org",
+     "url": "https://paultan.org/research/proton/saga/p2-13a-mc2/1.3-premium-at-2022/"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/550133326/27863684092",
+     "shop": "Aceer.os",
+     "price": 147.9,
+     "rating": 5.0,
+     "ratingCount": 2100,
+     "sold": "10k+",
+     "shipsFrom": "Melaka",
+     "overseas": false,
+     "notes": "Product page opened 2026-12-26. After voucher.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Windscreen sunshade (Custom-fit foldable front sunshade, Proton Saga 2016 onwards)",
+   "qty": 1,
+   "notes": "Shaped for the Saga from 2016 onwards.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Listing picture names Saga VVT, MC2 and MC3, 2016 to present. Shop is 10 years old.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "42 ratings, accepted because it is made for this car.",
+    "The seller says some light shows through the fabric.",
+    "It may use stick-on clips.",
+    "With a dashcam fitted, ask if it clears the camera."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/8330810/16620628903",
+     "shop": "Car Online Automart",
+     "price": 29.5,
+     "rating": 4.8,
+     "ratingCount": 42,
+     "sold": "84",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Warning triangle (Foldable reflective warning triangle)",
+   "qty": 1,
+   "notes": "Skip it if the car already has one.",
+   "verdict": "buy",
+   "priority": "must",
+   "summary": "Best seller among the triangles seen, from a shop 7 years old.",
+   "cons": [
+    "The listing does not mention MS 1409 or SIRIM.",
+    "Check the boot first: the car may already have a triangle.",
+    "No reflective vest was checked."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/170086754/17039099621",
+     "shop": "k.t.o online",
+     "price": 7.33,
+     "rating": 4.9,
+     "ratingCount": 3200,
+     "sold": "10k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "ShopeeVIP price on the product page 2026-12-26; RM7.56 without VIP. The page showed only 2 left at the discounted price.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Pressure washer (Kärcher K2 Power VPS 1.118-001.0)",
+   "qty": 1,
+   "notes": "The biggest cost here. Keep the nozzle more than 40 cm from the body and more than 50 cm around door glass.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "20 to 100 bar, 360 l/h (6 l/min), 230 V 50 Hz per Kärcher. Vario lance lets you drop the pressure for paint.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "Water inlet: Kärcher lists an adapter for an A3/4 inch garden hose connector, a built-in water filter and 40 °C max inlet water.",
+    "The tap must supply more than 6 l/min.",
+    "Manuals for other K2 models ask for at least 8 l/min, at most 12 bar, and a 1/2 inch hose at least 7.5 m long; not confirmed for this exact model.",
+    "Only 34 ratings, and SYK Hardware being an authorised Kärcher dealer was not confirmed, so the relaxed tag is a judgement call.",
+    "UK 3-pin plug not confirmed.",
+    "Proton's manual: keep the nozzle more than 40 cm from the body and more than 50 cm around door glass, and keep water off electrical parts in the engine bay."
+   ],
+   "sources": [
+    {
+     "title": "www.kaercher.com",
+     "url": "https://www.kaercher.com/my/home-garden/pressure-washers/k2-power-vps-kap-11180010.html"
+    },
+    {
+     "title": "s1.kaercher-media.com",
+     "url": "https://s1.kaercher-media.com/documents/datasheets/machines/en_MY/1.118-001.0_PI_en_MY.pdf"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/131254764/23775706498",
+     "shop": "SYK Hardware",
+     "price": 809.92,
+     "rating": 5.0,
+     "ratingCount": 34,
+     "sold": "81",
+     "shipsFrom": "Negeri Sembilan",
+     "overseas": false,
+     "notes": "After voucher, on page 2026-12-26 (RM839.90 on 2026-10-27)",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/131254764/17498782296",
+     "price": 555.89,
+     "rating": 4.9,
+     "sold": "537",
+     "shipsFrom": "Negeri Sembilan",
+     "overseas": false,
+     "notes": "SYK Kärcher K2.360 (160168680) 1400 W. Search card seen 2026-12-26; product page not opened",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Cordless blower (KEELAT KEAB007 cordless blower)",
+   "qty": 1,
+   "notes": "Dries mirrors, badges and wheels. Select pipe+1 3.0Ah.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Blows water out of mirrors, door handles, grille, lamps and wheel nuts before it drips.",
+   "cons": [
+    "Do not buy pipe+0 (no battery).",
+    "The product image shows a charger; confirm in the listing.",
+    "KEELAT OFFICIAL SHOP (shopee.com.my/product/292512369/28865991880) headline was RM65.00 but its 12V 1-battery turbo fan option was sold out, and its other variant prices were not read.",
+    "No maker spec sheet found."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/325858166/29226937221",
+     "shop": "keelat.my",
+     "price": 98.25,
+     "rating": 4.9,
+     "ratingCount": 1600,
+     "sold": "3k+",
+     "overseas": false,
+     "notes": "Select: pipe+1 3.0Ah. pipe+1 battery 3.0Ah selected on product page 2026-12-26, after voucher (sale price with countdown). RM64.60 headline is not for a battery kit.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/262239581/24009313996",
+     "price": 74.44,
+     "rating": 5.0,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "TOTAL cordless blower + battery + charger (20V). Search card seen 2026-12-26; product page not opened",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Car vacuum (Baseus cordless car vacuum AT class)",
+   "qty": 1,
+   "notes": "For quick cleaning; weak on sand stuck in carpet.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Official-store handheld for quick cabin cleans.",
+   "cons": [
+    "Do not vacuum water.",
+    "Weak on embedded sand in carpet."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/120593423/28215985868",
+     "shop": "Baseus Official Store",
+     "price": 76.3,
+     "rating": 4.9,
+     "ratingCount": 2800,
+     "sold": "8k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "After voucher, on product page 2026-12-26",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/131254764/23471940983",
+     "shop": "SYK Hardware",
+     "price": 254.25,
+     "rating": 5.0,
+     "sold": "1k+",
+     "overseas": false,
+     "notes": "Kärcher WD 1 Classic wet and dry vacuum (step-up). Search card seen 2026-12-26; product page not opened",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Snow foam (IGL Ecoclean Blizzard snow foam)",
+   "qty": 1,
+   "notes": "Optional: the shampoo also works in the foam sprayer. Wear eye protection with the concentrate.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Official store, 5.0 from 371 ratings, passes the floor on a gloss car. IGL says paintwork, PPF and vinyl safe.",
+   "cons": [
+    "Proton manual: keep the pressure nozzle over 40 cm from the body and over 50 cm from the door glass.",
+    "IGL's SDS gives pH 8.5 to 9.5, so it is mildly alkaline, not strictly pH-neutral.",
+    "The concentrate is Eye Damage Category 1: wear eye protection.",
+    "Do not let it dry."
+   ],
+   "sources": [
+    {
+     "title": "iglcoatings.com",
+     "url": "https://iglcoatings.com/wp-content/uploads/2025/05/Ecoclean-Blizzard_V3_220424-1.pdf"
+    },
+    {
+     "title": "shop.iglcoatings.com",
+     "url": "https://shop.iglcoatings.com/products/ecoclean-blizzard-snow-foam-car-wash-ph-neutral-shampoo"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/145516020/11116842198",
+     "shop": "IGL Coatings Official Store",
+     "price": 59.76,
+     "rating": 5.0,
+     "ratingCount": 371,
+     "sold": "1k+",
+     "overseas": false,
+     "notes": "Select: 500ml. Page showed a price range for the sizes; the 500ml price is read from the upper end of that range, not from a variant click. Before shop vouchers. 100ml is RM23.90.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Quick detailer (Meguiar's Hybrid Ceramic Detailer G200526)",
+   "qty": 1,
+   "notes": "Light dust between washes.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Passes the floor. Removes dust, fingerprints and bird droppings and tops up the ceramic wax. Meguiar's professional guide marks it clear coat safe.",
+   "cons": [
+    "Leaves protection behind, so follow the manual's wax rule: keep it off matt black parts, plastic bumpers and rubber strips.",
+    "Optional: the spray wax in this list already protects.",
+    "Only for light dust, not a gritty car.",
+    "Not confirmed as a clay lubricant."
+   ],
+   "sources": [
+    {
+     "title": "www.meguiars.com",
+     "url": "https://www.meguiars.com/products/automotive/paint/meguiars-hybrid-ceramic-detailer-g200526-26oz"
+    },
+    {
+     "title": "www.meguiars.com",
+     "url": "https://www.meguiars.com/sites/default/files/pdf/professional-catalog.pdf"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/36592523/8582336269",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 79.05,
+     "rating": 5.0,
+     "ratingCount": 1100,
+     "sold": "8k+",
+     "overseas": false,
+     "notes": "Select: 768ml. Page price RM79.05. Price is labelled After Voucher, so the shop voucher must be applied. Ships-from did not load.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/153078190/15575479428",
+     "shop": "OSREN MALAYSIA",
+     "price": 32.0,
+     "rating": 5.0,
+     "sold": "504",
+     "overseas": false,
+     "notes": "OSREN Luminous Automotive Swipe quick detailer. Search-card price; product page not opened, size not read.",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Water-spot remover (CARPRO Spotless 2.0)",
+   "qty": 1,
+   "notes": "Only if spots remain after washing and claying. It can strip wax.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Passes the floor on ratings and shop. CARPRO says it is safe on clear coat when used as directed.",
+   "cons": [
+    "Dark paint shows water spots, so dry the car after washing first.",
+    "Acidic (pH 4).",
+    "Cool panel in shade, spot-test, on and off quickly, then neutralise with soapy water.",
+    "It may strip wax, sealant and glass coating, so reapply.",
+    "Only buy it if washing and clay do not remove the spots.",
+    "Ships-from was not read."
+   ],
+   "sources": [
+    {
+     "title": "www.carpro-us.com",
+     "url": "https://www.carpro-us.com/deep-cleanse/carpro-spotless-2-0-water-spot-remover-500ml-17oz/"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/20238642/2305595521",
+     "shop": "CARPRO Malaysia",
+     "price": 73.0,
+     "rating": 4.9,
+     "ratingCount": 437,
+     "sold": "1k+",
+     "overseas": false,
+     "notes": "Select: 500ml, with free applicator block. Page showed RM73.00 as a ShopeeVIP exclusive price, with RM83.00 struck through. Without VIP it may cost RM83.00.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Exterior trim restorer (CARPRO PERL water-based SiO2 dressing)",
+   "qty": 1,
+   "notes": "A 2024 car may not need this yet.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Passes the floor. Water-based SiO2 dressing for black plastic and rubber; one bottle can also do tyres and engine-bay plastics.",
+   "cons": [
+    "Proton manual: keep wax and polish off matt black parts, plastic bumpers and rubber strips.",
+    "This is a dressing, not a wax, but Proton does not name it as approved, so patch-test.",
+    "Unpainted plastic and rubber only, about 1:3 with water, buff dry.",
+    "A 2024 car may not need trim restoring yet.",
+    "Keep off tyre tread and brakes."
+   ],
+   "sources": [
+    {
+     "title": "www.carsupplieswarehouse.com",
+     "url": "https://www.carsupplieswarehouse.com/collections/new-products/products/car-perl"
+    },
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/20238642/224725259",
+     "shop": "CARPRO Malaysia",
+     "price": 89.0,
+     "rating": 5.0,
+     "ratingCount": 778,
+     "sold": "2k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 500ml. Listed price before shop vouchers (strike-through RM92).",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Engine bay degreaser (CAREGA Grease Remover, non-soda degreaser)",
+   "qty": 1,
+   "notes": "Wipe off with a damp cloth; do not spray water on electrical parts.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Passes the floor. The brand's listing says soda-free, acid-free, non-damaging to alloys and safe for all surfaces.",
+   "cons": [
+    "Proton manual: do not spray water on electrical parts in the engine bay, so wipe off with a damp cloth instead of rinsing.",
+    "Alkaline; the safety claims are the seller-brand's own, no SDS checked.",
+    "Cold engine, engine off, spray onto a brush or cloth, no pressure washer.",
+    "Keep away from the alternator, fuse box, sensors, connectors and intake, and off the paint.",
+    "Wear gloves.",
+    "Ask Proton first if unsure about warranty."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/521130730/26609199465",
+     "shop": "CAREGA",
+     "price": 19.9,
+     "rating": 5.0,
+     "ratingCount": 320,
+     "sold": "689",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 1L. Page showed a price range for the sizes; the 1L price is read from the lower end of that range, not from a variant click. Before shop vouchers. Upper end RM59.90.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Tyre brush (Koot soft bristle wheel hub and rim brush)",
+   "qty": 1,
+   "notes": "Tyre rubber only, never the alloy rims.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Passed the floor today, and the listing is for rims and tyres. Use it on the rubber sidewalls only.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "Do NOT use it on the alloy rims: bristles are PP plastic and Proton's manual warns that brushes can damage the wheel surface.",
+    "The page also has a Tyre Bundle variant; its price was not reliably read.",
+    "Shop is 21 months old."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner's manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1515768157/41113833116",
+     "shop": "Koot Auto Care",
+     "price": 28.99,
+     "rating": 5.0,
+     "ratingCount": 619,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "On product page 2026-12-26; page also listed RM49.00",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/1055628961/46901118757",
+     "price": 6.08,
+     "rating": 5.0,
+     "sold": "1k+",
+     "overseas": false,
+     "notes": "Blooming long-handle tyre cleaning brush. Search card seen 2026-12-26; product page not opened",
+     "tag": "CHEAPER_BUT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Inspection light (SUPERFIRE J01 4-in-1 work flashlight COB/UV)",
+   "qty": 1,
+   "notes": "Shows swirl marks and missed spots.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Shows swirls, water spots and missed residue on gloss paint.",
+   "cons": [
+    "Has a laser: do not point at eyes.",
+    "Lumen and battery claims not checked."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/373023204/15618529804",
+     "shop": "SUPERFIRE Flashlight Manufacturers",
+     "price": 36.11,
+     "rating": 4.9,
+     "ratingCount": 788,
+     "sold": "4k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: J01-800mAh-Red Laser (assumed for headline price, not clicked). After voucher, on product page 2026-12-26",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}
