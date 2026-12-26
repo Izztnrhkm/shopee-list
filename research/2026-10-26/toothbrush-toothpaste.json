@@ -1,14 +1,14 @@
 {
  "shopeeList": 1,
  "list": "Toothbrush & Toothpaste",
- "researchedAt": "2026-10-28",
+ "researchedAt": "2026-12-26",
  "items": [
   {
    "name": "Electric toothbrush",
    "qty": 2,
    "notes": "",
-   "verdict": "buy",
-   "summary": "Electric brushes cut plaque about 21% and gum inflammation about 11% more than manual ones after 3+ months (Cochrane). A pressure sensor is the must-have. One handle each; do not share.",
+   "verdict": "consider",
+   "summary": "Audit 26 Dec: Change this pick. SOLD OUT today. Wait for restock at RM161. The other official-shop Sonicare is about RM234 (search price). Electric brushes cut plaque about 21% and gum inflammation about 11% more than manual ones after 3+ months (Cochrane). A pressure sensor is the must-have. One handle each; do not share.",
    "pros": [],
    "cons": [],
    "sources": [
@@ -32,11 +32,11 @@
      "price": 161.1,
      "badge": "mall",
      "shipsFrom": "Selangor",
-     "checked": "2026-10-28",
-     "notes": "RELAXED: low review count but official store. Pressure sensor confirmed on listing. Ships from Selangor. 26 reviews is low but it is the brand's own store. Verified 2026-10-28: shop 4 yrs, 100% response.",
-     "rating": 5.0,
-     "ratingCount": 26,
-     "sold": "187",
+     "checked": "2026-12-26",
+     "notes": "SOLD OUT on 26 Dec. RELAXED: low review count but official store. Pressure sensor confirmed on listing. Ships from Selangor. 26 reviews is low but it is the brand's own store. Verified 2026-10-28: shop 4 yrs, 100% response.",
+     "rating": 4.9,
+     "ratingCount": 67,
+     "sold": 425,
      "tag": "PICK",
      "image": "https://down-my.img.susercontent.com/file/sg-11134301-823rh-mohyq2atf2mhcd",
      "overseas": false
@@ -123,7 +123,7 @@
    "qty": 1,
    "notes": "",
    "verdict": "consider",
-   "summary": "Each handle includes one head; buy a 4-pack when the first heads are 3 months old.",
+   "summary": "Audit 26 Dec: Wait. Not needed until 3 months after the brushes. Each handle includes one head; buy a 4-pack when the first heads are 3 months old.",
    "pros": [],
    "cons": [],
    "sources": [
@@ -192,7 +192,7 @@
    "qty": 1,
    "notes": "",
    "verdict": "consider",
-   "summary": "The budget route: soft bristles, replace every 3 to 4 months (ADA).",
+   "summary": "Audit 26 Dec: Wait. Use as the stopgap while the Sonicare is sold out. The budget route: soft bristles, replace every 3 to 4 months (ADA).",
    "pros": [],
    "cons": [],
    "sources": [
@@ -246,7 +246,7 @@
    "qty": 2,
    "notes": "",
    "verdict": "buy",
-   "summary": "Stannous fluoride 0.454% (1450 ppm) covers cavities, gums, sensitivity and surface stains in one tube.",
+   "summary": "Audit 26 Dec: Right formula, cheap. Stannous fluoride 0.454% (1450 ppm) covers cavities, gums, sensitivity and surface stains in one tube.",
    "pros": [],
    "cons": [],
    "sources": [

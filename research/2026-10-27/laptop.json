@@ -1,15 +1,15 @@
 {
  "shopeeList": 1,
  "list": "Laptop",
- "researchedAt": "2026-10-27",
+ "researchedAt": "2026-12-26",
  "items": [
   {
    "name": "Laptop for IT and travel (ASUS Zenbook 14 OLED 32GB)",
    "qty": 1,
    "notes": "Covers IT work, light gaming and thin-and-light; pairs with the planned desktop.",
-   "verdict": "buy",
+   "verdict": "skip",
    "image": "https://down-my.img.susercontent.com/file/my-11134207-820lf-mlyhkgtfe2o5e2",
-   "summary": "Best value x86 laptop with 32 GB for VMs, 1.2 kg and a 75 Wh battery. Keep the planned desktop for gaming.",
+   "summary": "Audit 26 Dec: RM5,459 (was RM5,759). 6-core chip, slower under sustained load than last year's Ryzen AI 7 350, RAM soldered. The desktop does more for less. Best value x86 laptop with 32 GB for VMs, 1.2 kg and a 75 Wh battery. Keep the planned desktop for gaming.",
    "pros": [
     "32 GB for VMs",
     "1.2 kg, 75 Wh",
@@ -28,18 +28,18 @@
     {
      "url": "https://shopee.com.my/product/475306177/8076360021",
      "shop": "ASUS Brand Store - P.C. Image",
-     "price": 5759,
+     "price": 5459,
      "shipping": "",
      "rating": 4.9,
-     "ratingCount": 83,
-     "sold": "239",
+     "ratingCount": 96,
+     "sold": 289,
      "badge": "none",
      "shipsFrom": "Malaysia",
      "overseas": false,
      "voucher": "",
-     "notes": "Ryzen AI 7 445 (6 cores), 32 GB LPDDR5X soldered, 512 GB, 14in OLED 60 Hz, 75 Wh, 1.2 kg. x86 so VMware and x86 VMs work. Review count relaxed.",
+     "notes": "ShopeeVIP price after voucher. Ryzen AI 7 445 (6 cores), 32 GB LPDDR5X soldered, 512 GB, 14in OLED 60 Hz, 75 Wh, 1.2 kg. x86 so VMware and x86 VMs work. Review count relaxed.",
      "tag": "PICK",
-     "checked": "2026-10-27",
+     "checked": "2026-12-26",
      "image": "https://down-my.img.susercontent.com/file/my-11134207-820lf-mlyhkgtfe2o5e2"
     },
     {
@@ -99,9 +99,9 @@
    "name": "Gaming laptop (MSI Cyborg A15 Max RTX 5060)",
    "qty": 1,
    "notes": "Only if you want a laptop instead of the planned IdealTech desktop.",
-   "verdict": "consider",
+   "verdict": "skip",
    "image": "https://down-my.img.susercontent.com/file/sg-11134201-8257t-mrtpeolki9du10",
-   "summary": "Cheapest RTX 5060 laptop from an official store. It overlaps with the planned desktop, so buy it only if you need to carry it.",
+   "summary": "Audit 26 Dec: Older CPU, 16 GB, overlaps the desktop. Cheapest RTX 5060 laptop from an official store. It overlaps with the planned desktop, so buy it only if you need to carry it.",
    "pros": [
     "RTX 5060 at 100 W",
     "2 RAM slots, max 64 GB",

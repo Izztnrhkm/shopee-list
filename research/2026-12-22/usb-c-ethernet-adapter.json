@@ -1,7 +1,7 @@
 {
  "shopeeList": 1,
  "list": "USB-C Ethernet Adapter",
- "researchedAt": "2026-12-22",
+ "researchedAt": "2026-12-26",
  "items": [
   {
    "name": "USB-C Ethernet adapter (Vention 1000 Mbps)",
@@ -9,7 +9,7 @@
    "notes": "Select the 1000 Mbps option, not 100 Mbps.",
    "verdict": "buy",
    "image": "https://down-my.img.susercontent.com/file/c543c9d1016678793c78d5b474708153",
-   "summary": "The Vention 1000 Mbps is the cheapest listing that passes the quality floor, at RM39.59 from its Mall store. UGREEN has far more ratings for RM11.84 more.",
+   "summary": "Audit 26 Dec: Choose the 1000 Mbps variant. This replaces both UGREEN hubs. The Vention 1000 Mbps is the cheapest listing that passes the quality floor, at RM39.59 from its Mall store. UGREEN has far more ratings for RM11.84 more.",
    "pros": [
     "Works from a data-only USB-C port",
     "RTL8153 chip stated in the listing",

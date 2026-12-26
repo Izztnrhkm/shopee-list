@@ -1,7 +1,7 @@
 {
  "shopeeList": 1,
  "list": "Bath towel",
- "researchedAt": "2026-11-11",
+ "researchedAt": "2026-12-26",
  "items": [
   {
    "name": "Bath towel, best quality 70x140 cm (KapasLUXE 600 GSM)",
@@ -9,7 +9,7 @@
    "notes": "Quality-first pick, budget up to RM100 each. Snow White or Dusty Rose in stock; Steel Grey and French Blue sold out in bath size.",
    "verdict": "buy",
    "image": "https://down-my.img.susercontent.com/file/my-11134207-7rasa-m2f5bo7n3y65f4",
-   "summary": "Best quality under RM100: 600 GSM extra-long-staple cotton with a maker-stated OEKO-TEX Standard 100 claim, plush but still inside the 450 to 600 GSM band for a humid bathroom. Two cost about RM154.48 with the 15% shop voucher.",
+   "summary": "Audit 26 Dec: The quality choice: 950 ratings, RM94.07 today. Best quality under RM100: 600 GSM extra-long-staple cotton with a maker-stated OEKO-TEX Standard 100 claim, plush but still inside the 450 to 600 GSM band for a humid bathroom. Two cost about RM154.48 with the 15% shop voucher.",
    "pros": [
     "600 GSM, 100% extra-long-staple cotton (37 mm)",
     "OEKO-TEX Standard 100 per maker",
@@ -30,18 +30,18 @@
     {
      "url": "https://shopee.com.my/product/318186409/15941742139",
      "shop": "Kapas Living Official Store",
-     "price": 90.87,
+     "price": 94.07,
      "shipping": "",
      "rating": 4.9,
-     "ratingCount": 901,
+     "ratingCount": 950,
      "sold": "5k+",
      "badge": "mall",
      "shipsFrom": "Malaysia",
      "overseas": false,
      "voucher": "Shop voucher 15% off, min spend RM100, capped RM50",
-     "notes": "Bath Towel 70x140 cm, 600 GSM, Snow White or Dusty Rose. 11.11 price, list RM106.90. Two with voucher about RM154.48.",
+     "notes": "ShopeeVIP price. Bath Towel 70x140 cm, 600 GSM, Snow White or Dusty Rose. 11.11 price, list RM106.90. Two with voucher about RM154.48.",
      "tag": "PICK",
-     "checked": "2026-11-11",
+     "checked": "2026-12-26",
      "image": "https://down-my.img.susercontent.com/file/my-11134207-7rasa-m2f5bo7n3y65f4"
     },
     {
@@ -169,9 +169,9 @@
    "name": "Bath towel 70x140 cm (EURO TOWEL Hotel 550 g)",
    "qty": 2,
    "notes": "One each; buy 4 to rotate so towels dry fully.",
-   "verdict": "buy",
+   "verdict": "skip",
    "image": "https://down-my.img.susercontent.com/file/my-11134207-820la-mkurac3vmxvlae",
-   "summary": "Cheapest towel that passes the quality floor, in the 400 to 600 GSM sweet spot for a humid bathroom. Step up to KAPASLITE for certified ELS cotton that dries faster.",
+   "summary": "Audit 26 Dec: Duplicate. The value choice at RM19.99. Buy this or the KapasLUXE, not both. Cheapest towel that passes the quality floor, in the 400 to 600 GSM sweet spot for a humid bathroom. Step up to KAPASLITE for certified ELS cotton that dries faster.",
    "pros": [
     "~561 GSM, 100% cotton",
     "4.9 stars, 792 ratings",
@@ -311,9 +311,9 @@
    "name": "Bath sheet 90x180 cm (EURO King Towel 950 g)",
    "qty": 2,
    "notes": "Only if you want a bigger wrap.",
-   "verdict": "consider",
+   "verdict": "skip",
    "image": "https://down-my.img.susercontent.com/file/my-11134207-7rasc-m0pvqkdrkzyz76",
-   "summary": "Big, thick 100% cotton sheet at RM29.90. Holds more water, so it dries slower in humid air.",
+   "summary": "Audit 26 Dec: Slow to dry in humid air, weight claim inflated. Big, thick 100% cotton sheet at RM29.90. Holds more water, so it dries slower in humid air.",
    "pros": [
     "90x180 cm",
     "~586 GSM combed cotton",
