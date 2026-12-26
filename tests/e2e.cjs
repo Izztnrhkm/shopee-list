@@ -125,11 +125,13 @@ async function context(b, who) {
   await W.goto(`http://localhost:8765/#/l/oldKitchen`); await W.waitForSelector('li.item');
   // Pinned bars stay in view after the screen's entry animation (regression: 27 Oct).
   await W.waitForTimeout(400);
-  // Pinned = its bottom edge sits exactly on the tab bar's top edge, and it stays there when the page scrolls.
+  // Pinned = its bottom edge sits exactly on the tab bar's top edge (or the screen's, on the item
+  // page, which has no tab bar), and it stays there when the page scrolls.
   const pinned = async (P, sel) => P.evaluate(async (sel) => {
     const e = document.querySelector(sel); const tab = document.querySelector('#tabbar');
     if (!e || !tab) return false;
-    const onTab = () => Math.abs(e.getBoundingClientRect().bottom - tab.getBoundingClientRect().top) <= 2;
+    const floor = () => (tab.offsetHeight ? tab.getBoundingClientRect().top : window.innerHeight);
+    const onTab = () => Math.abs(e.getBoundingClientRect().bottom - floor()) <= 2;
     const before = onTab();
     document.body.style.minHeight = '3000px'; window.scrollTo(0, 400); await new Promise((r) => setTimeout(r, 50));
     const after = onTab();
@@ -149,7 +151,18 @@ async function context(b, who) {
   });
   check(midEntry, 'totals bar stays pinned while the screen animates in');
   await W.goto(`http://localhost:8765/#/l/oldKitchen/p/oldRice`); await W.waitForTimeout(700);
-  check(await pinned(W, '.bottom-actions'), 'Mark as bought bar stays pinned on the item page');
+  check(await pinned(W, '.bottom-actions'), 'action bar stays pinned on the item page');
+  // Going through a list: Review opens the first item, Next the second, the last one offers
+  // Done, and the phone's Back goes to the list, not to the item before.
+  await W.goto(`http://localhost:8765/#/l/oldKitchen`); await W.waitForSelector('li.item');
+  await W.click('.totalbar a:has-text("Review 2 items")'); await W.waitForSelector('.review-card');
+  check(await W.locator('.pager .count').textContent() === '1 of 2', 'Review opens the first item');
+  const firstItem = await W.locator('.item-title').textContent();
+  await W.click('.bottom-actions a:has-text("Next")'); await W.waitForTimeout(300);
+  check(await W.locator('.pager .count').textContent() === '2 of 2' && await W.locator('.item-title').textContent() !== firstItem, 'Next opens the second item');
+  check(await W.locator('.bottom-actions a:has-text("Done")').count() === 1, 'the last item offers Done');
+  await W.goBack(); await W.waitForSelector('li.item', { timeout: 5000 }).catch(() => {});
+  check(await W.locator('li.item').count() === 2, 'Back returns to the list');
   await W.goto(`http://localhost:8765/#/l/oldKitchen`); await W.waitForSelector('li.item');
   await W.click('button[aria-label^="Mark bought: Rice cooker"]');
   await A.goto(`http://localhost:8765/#/l/oldKitchen`);
@@ -168,14 +181,14 @@ async function context(b, who) {
   const bg = () => A.evaluate(() => getComputedStyle(document.body).backgroundColor);
   check(await theme() === 'light', 'starts light when the phone is light (Auto)');
   await A.click('#theme-btn'); await A.waitForTimeout(800);
-  check(await theme() === 'dark' && await bg() === 'rgb(22, 21, 20)', `header button switches to dark (${await bg()})`);
+  check(await theme() === 'dark' && await bg() === 'rgb(0, 0, 0)', `header button switches to dark (${await bg()})`);
   check(await A.evaluate(() => localStorage.getItem('shopee-list-theme')) === 'dark', 'dark choice saved on this phone');
   check(await A.locator('[aria-label="Appearance"] button[aria-checked="true"]').textContent() === 'Dark', 'Household shows Dark selected');
   check(await A.getAttribute('#theme-btn', 'aria-label') === 'Switch to light mode', 'button label offers light mode');
   await A.reload(); await A.waitForSelector('text=Appearance');
   check(await theme() === 'dark', 'dark is kept after reload');
   await A.click('[aria-label="Appearance"] button:has-text("Light")'); await A.waitForTimeout(800);
-  check(await theme() === 'light' && await bg() === 'rgb(246, 245, 243)', 'Household Light switches back');
+  check(await theme() === 'light' && await bg() === 'rgb(245, 245, 247)', 'Household Light switches back');
   await A.click('[aria-label="Appearance"] button:has-text("Auto")'); await A.waitForTimeout(800);
   check(await A.evaluate(() => localStorage.getItem('shopee-list-theme')) === null, 'Auto clears the saved choice');
   await A.emulateMedia({ colorScheme: 'dark' }); await A.waitForTimeout(300);

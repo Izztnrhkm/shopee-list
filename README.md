@@ -5,12 +5,14 @@ A phone-first shopping list for Shopee Malaysia (shopee.com.my) that syncs betwe
 **Open it at https://shopee-list-dea0e.firebaseapp.com/** (add that address to your home screen). Deploys and setup: [docs/OPERATIONS.md](docs/OPERATIONS.md).
 
 - Keep several lists, e.g. "Raya" or "Kitchen". Each item shows its photo, price, verdict and the reason it is the pick.
+- **Review:** open a list and tap **Review**. Each item is one card: photo, price, verdict, the reason, watch-outs, priority, then **Open in Shopee**, **Bought** and **Next**. Full research, listings and price history open with a tap. Swipe left or right to step through items on a phone; on a wide screen use the photo strip or the arrow keys.
 - Set a priority (Must-have, Should have, Nice to have) and tag items for the next Shopee double-day sale (11.11, 12.12…).
 - **Buy next** gathers every must-have across your lists with a total, and a second view lists everything waiting for the sale.
 - For each item, compare the Shopee listings you are considering: price, shipping, rating, sold count, seller type, where it ships from, vouchers and notes. The pick drives the list totals.
 - **Price history:** every re-check (typed in, or a new import from Claude) adds a dated price, so the item shows up or down since research and the lowest price seen.
 
 - **Ask Claude to research:** type what you want to buy; the app opens a Claude chat with the full research request written (list, budget, quality rules, where to send the result). The research itself runs in the chat, in your Chrome.
+- **Look:** large product photos, plenty of space and soft motion (photos grow from the list into the item page).
 - **Feel:** short sounds, light vibration on Android, and small animations (a tick pops, a bought item slides away with confetti). Sounds can be turned off in Household; iPhone stays quiet in silent mode; animations follow Reduce Motion.
 - **Household:** invite your partner with a link (WhatsApp works). You both see and edit the same lists, and ticks show who bought what.
 - **Add from Claude:** pick one or several lists from the research library in the app, or paste an import block from a chat. Every item is added with its best listings and a verdict (Worth it, Consider, Skip) with pros, cons and sources. See [docs/IMPORT.md](docs/IMPORT.md).
@@ -21,7 +23,7 @@ The app itself does not read Shopee: Shopee blocks automated access, so research
 ## Tests
 
 - `node --test tests/logic.test.mjs`: import, price history and sale-date logic (Node 18 or later, no installs).
-- Security rules and the household flow need the Firestore emulator (Java 21 or later). From `tests/`: `npm ci` (installs the exact versions in `package-lock.json`), then `npm run test:rules` (12 checks), and with the repo served on port 8765 (`python3 -m http.server 8765` in the repo root) `npm run test:e2e` (47 checks: copy of old lists, invite, join, shared ticks, refused reuse, removal, light and dark, refresh and the update pill).
+- Security rules and the household flow need the Firestore emulator (Java 21 or later). From `tests/`: `npm ci` (installs the exact versions in `package-lock.json`), then `npm run test:rules` (12 checks), and with the repo served on port 8765 (`python3 -m http.server 8765` in the repo root) `npm run test:e2e` (50 checks: copy of old lists, invite, join, going through a list, shared ticks, refused reuse, removal, light and dark, refresh and the update pill).
 
 ## How it works
 
