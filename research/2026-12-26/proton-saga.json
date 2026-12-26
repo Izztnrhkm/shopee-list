@@ -628,7 +628,7 @@
    "notes": "One to clean, one to finish. Select Wavy Edgeless 380GSM.",
    "verdict": "buy",
    "priority": "should",
-   "summary": "Lint-free waffle weave made for glass. Shop is 7 years old.",
+   "summary": "Audit 27 Dec: RM5.92, 5.0 from 187 ratings, in stock. A separate towel keeps wax and dressing off the glass. The page says it is for cleaning, not drying. Lint-free waffle weave made for glass. Shop is 7 years old.",
    "cons": [
     "Misses part of the quality rule (rating count, shop age or response rate)",
     "187 ratings and a 76% response rate, both below the usual rule.",
@@ -656,15 +656,15 @@
    "name": "Spray bottle, 500 ml (Heavy duty chemical resistant spray bottle, 500 ml)",
    "qty": 2,
    "notes": "For diluted cleaner and clay lubricant. Select Translucent (HDPE).",
-   "verdict": "buy",
+   "verdict": "consider",
    "priority": "should",
-   "summary": "Chemical-resistant trigger and 571 ratings. Shop is 7 years old.",
+   "summary": "Audit 27 Dec: Wait. Buy one only when you buy the seat cleaner or clay, which are both on wait. RM11.98 is fair for a chemical-resistant trigger; plain 500 ml bottles start around RM4 to RM5 (search prices). Chemical-resistant trigger and 571 ratings. Shop is 7 years old.",
    "cons": [
     "Misses part of the quality rule (rating count, shop age or response rate)",
     "The shop answers 76% of chats, below the usual 80%.",
-    "Only 6 left when checked.",
     "Label each bottle with product and dilution.",
-    "Do not store strong acids or solvents in it."
+    "Do not store strong acids or solvents in it.",
+    "Stock differs by option: 6 of the translucent one were left at the first check."
    ],
    "sources": [],
    "listings": [
@@ -687,9 +687,9 @@
    "name": "Interior brush (Horsehair cleaning brush, car interior and seat)",
    "qty": 1,
    "notes": "For fabric seats, after vacuuming.",
-   "verdict": "buy",
+   "verdict": "consider",
    "priority": "should",
-   "summary": "Soft horsehair blend for fabric seats. Shop is 7 years old.",
+   "summary": "Audit 27 Dec: Wait. Only useful with the seat cleaner, which is on wait. RM15.63 is a fair price: similar horsehair brushes were RM13.54 to RM21.80 (search prices). Soft horsehair blend for fabric seats. Shop is 7 years old.",
    "cons": [
     "Misses part of the quality rule (rating count, shop age or response rate)",
     "157 ratings and a 76% response rate, both below the usual rule.",
@@ -1742,9 +1742,9 @@
    "name": "Phone mount (Baseus PrimeTrip VC2 Flex magnetic mount)",
    "qty": 1,
    "notes": "Select VC2 Black.",
-   "verdict": "consider",
+   "verdict": "skip",
    "priority": "nice",
-   "summary": "Official store with a 2-year warranty and 2.2k ratings.",
+   "summary": "Audit 27 Dec: Duplicate. Same Baseus listing as the car mount in the iPhone 17 Accessories list, same RM32.13. Keep one entry. Official store with a 2-year warranty and 2.2k ratings.",
    "cons": [
     "Holds a MagSafe phone or case.",
     "VC2 Black has no wireless charging.",
@@ -1773,7 +1773,7 @@
    "notes": "Skip it if your car's own USB ports are enough.",
    "verdict": "consider",
    "priority": "nice",
-   "summary": "Official store. One USB-C and one USB-A port.",
+   "summary": "Audit 27 Dec: Wait. Try the car's own USB port first. This takes the 12V socket that a dashcam or tyre inflator may need, and 30W is shared by both ports. Official store. One USB-C and one USB-A port.",
    "cons": [
     "It uses the 12V socket, which the dashcam and tyre inflator also need. 30W is the total for both ports."
    ],
@@ -1798,9 +1798,9 @@
    "name": "Car bin (OATSBASF push-lid car bin, 800 ml)",
    "qty": 1,
    "notes": "Optional.",
-   "verdict": "consider",
+   "verdict": "skip",
    "priority": "nice",
-   "summary": "Official store, washable, with 90 bags included.",
+   "summary": "Audit 27 Dec: RM22.31 for 800 ml, and the fit in the Saga is not confirmed. A small bag does the job. The shop answers 64% of chats. Official store, washable, with 90 bags included.",
    "cons": [
     "Fit in the Saga's door pocket or cup holder was not checked.",
     "Shop age and response rate were not read."
@@ -1825,9 +1825,9 @@
    "name": "Kneeling pad (NBR kneeling and balance pad)",
    "qty": 1,
    "notes": "For cleaning wheels and sills.",
-   "verdict": "consider",
+   "verdict": "buy",
    "priority": "nice",
-   "summary": "Cheap padding for wheels and sills. Shop is nearly 3 years old.",
+   "summary": "Audit 27 Dec: RM5.90 with Black-20MM selected, 4.8 from 1.6k ratings, 100% response. It was a timed sale price; at the usual RM15 use a folded towel instead. Cheap padding for wheels and sills. Shop is nearly 3 years old.",
    "cons": [
     "Sold as a fitness pad.",
     "Keep it away from solvents and iron remover."
@@ -1843,7 +1843,7 @@
      "sold": "5k+",
      "shipsFrom": "Johor",
      "overseas": false,
-     "notes": "Select: Black-20MM, 44 x 30 cm. Product page 2026-12-26: RM5.90 shown before choosing an option. The 40 mm option may cost more.",
+     "notes": "Select: Black-20MM, 44 x 30 cm. RM5.90 read 2026-12-26 with this option selected, during a timed sale (RM15.00 is the struck price).",
      "tag": "PICK",
      "checked": "2026-12-26"
     }
@@ -1855,7 +1855,7 @@
    "notes": "Makes rain bead on the windscreen. Select Glaco BigWater 120ml.",
    "verdict": "consider",
    "priority": "nice",
-   "summary": "Well-proven windscreen repellent, applied by hand with the built-in felt.",
+   "summary": "Audit 27 Dec: Wait. Fair price at RM27.37 (others RM26.90, search price), 5.0 from 2k ratings. Fit the new wipers first and add this only if you want rain to bead, as residue can make wipers judder. Well-proven windscreen repellent, applied by hand with the built-in felt.",
    "cons": [
     "Glass only, not paint, plastic or headlights.",
     "Clean dry glass, wait 5 to 10 minutes, then wipe off with a damp towel.",
@@ -1903,7 +1903,7 @@
    "notes": "Only if tar or sap stays after washing.",
    "verdict": "consider",
    "priority": "nice",
-   "summary": "Chosen on paint safety: IGL says it is gentle on paint, trim and clear coat, and pH 7. Bug splatter and sap are covered too.",
+   "summary": "Audit 27 Dec: Wait. Buy only if tar or sap stays after a wash. 100 ml for RM26.87 costs far more per ml than Waxco at RM21 for 550 ml, but IGL states it is gentle on paint. Chosen on paint safety: IGL says it is gentle on paint, trim and clear coat, and pH 7. Bug splatter and sap are covered too.",
    "cons": [
     "Misses part of the quality rule (rating count, shop age or response rate)",
     "197 ratings, allowed because it is the official store.",
@@ -1938,7 +1938,7 @@
      "shop": "Chemical Industry Sdn Bhd",
      "price": 21.0,
      "rating": 4.8,
-     "ratingCount": 850,
+     "ratingCount": 851,
      "sold": "2k+",
      "shipsFrom": "Selangor",
      "overseas": false,
