@@ -134,10 +134,10 @@
   {
    "name": "Drying towel (Koot twisted loop drying towel 1200GSM)",
    "qty": 2,
-   "notes": "Select Purple 60 x 90 cm first and check its price: if one costs no more than two small towels, buy that. RM17.45 is a ShopeeVIP price.",
+   "notes": "Select Blue 40x60cm. One 60 x 90 cm towel is RM39.99, so two small ones cost less. ShopeeVIP price.",
    "verdict": "buy",
    "priority": "should",
-   "summary": "Known-price fallback: two small towels dry a sedan (RM34.90 for 2).",
+   "summary": "Two small towels dry a sedan for RM34.90, less than one large towel.",
    "cons": [
     "Misses part of the quality rule (rating count, shop age or response rate)",
     "Small for a car, so buy 2.",
@@ -155,7 +155,7 @@
      "sold": "3k+",
      "shipsFrom": "Selangor",
      "overseas": false,
-     "notes": "Select: Blue 40x60cm (assumed cheapest variant, not clicked). On product page 2026-12-26, ShopeeVIP exclusive price (RM49.00 is the struck price)",
+     "notes": "Select: Blue 40x60cm. ShopeeVIP price on the product page 2026-12-26 (the 60 x 90 cm option is RM39.99)",
      "tag": "PICK",
      "checked": "2026-12-26"
     }
@@ -257,14 +257,13 @@
    "priority": "must",
    "summary": "Shop is 7 years old. 1/2 inch hose on a reel, free standing or wall mounted, with fittings.",
    "cons": [
-    "Misses part of the quality rule (rating count, shop age or response rate)",
-    "The page showed no response rate, only \"within minutes\" for response time.",
+    "Only 6 left when checked.",
     "The accessories are not itemised, and the fit to your tap and to the Kärcher K2 inlet adapter was not confirmed: ask the seller.",
-    "Choose IHRS-6115 for 15 m; the \"SET KITA\" options are different."
+    "The \"SET KITA\" options are different."
    ],
    "sources": [
     {
-     "title": "www.kaercher.com",
+     "title": "Kärcher K2 Power VPS page",
      "url": "https://www.kaercher.com/my/home-garden/pressure-washers/k2-power-vps-kap-11180010.html"
     }
    ],
@@ -278,7 +277,7 @@
      "sold": "10k+",
      "shipsFrom": "Perak",
      "overseas": false,
-     "notes": "Select: IHRS-6115 (15 m). Product page opened 2026-12-26: RM66.00 after voucher, shown before choosing a size, so it is assumed to be the 15 m price. The page also lists a 20 m option.",
+     "notes": "Select: IHRS-6115 (15 m). Read on the product page 2026-12-26 with this option selected, after voucher.",
      "tag": "PICK",
      "checked": "2026-12-26"
     }
@@ -620,6 +619,102 @@
      "notes": "CARPRO Clarify glass cleaner. Select: 500ml. Search-card price; product page not opened.",
      "tag": "ALT",
      "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Glass towel (Edgeless waffle weave glass towel, 380 GSM)",
+   "qty": 2,
+   "notes": "One to clean, one to finish. Select Wavy Edgeless 380GSM.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Lint-free waffle weave made for glass. Shop is 7 years old.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "187 ratings and a 76% response rate, both below the usual rule.",
+    "For cleaning glass, not for drying.",
+    "Wash without fabric softener."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/232860120/16224801160",
+     "shop": "admsolutions.my",
+     "price": 5.92,
+     "rating": 5.0,
+     "ratingCount": 187,
+     "sold": "1k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Wavy Edgeless 380GSM, 40 x 40 cm. Read on the product page 2026-12-26 with this option selected.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Spray bottle, 500 ml (Heavy duty chemical resistant spray bottle, 500 ml)",
+   "qty": 2,
+   "notes": "For diluted cleaner and clay lubricant. Select Translucent (HDPE).",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Chemical-resistant trigger and 571 ratings. Shop is 7 years old.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "The shop answers 76% of chats, below the usual 80%.",
+    "Only 6 left when checked.",
+    "Label each bottle with product and dilution.",
+    "Do not store strong acids or solvents in it."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/232860120/4220835103",
+     "shop": "admsolutions.my",
+     "price": 11.98,
+     "rating": 4.9,
+     "ratingCount": 571,
+     "sold": "2k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Translucent (HDPE), 500 ml. Read on the product page 2026-12-26 with this option selected.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Interior brush (Horsehair cleaning brush, car interior and seat)",
+   "qty": 1,
+   "notes": "For fabric seats, after vacuuming.",
+   "verdict": "buy",
+   "priority": "should",
+   "summary": "Soft horsehair blend for fabric seats. Shop is 7 years old.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "157 ratings and a 76% response rate, both below the usual rule.",
+    "Do not use on piano black or glossy trim.",
+    "Try a soft cloth first, as Proton's manual advises."
+   ],
+   "sources": [
+    {
+     "title": "Proton Saga owner manual",
+     "url": "https://cms-assets.proton.com/proton-cms-blob/media/3odczts3/saga_owners_manual_feb2023.pdf"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/232860120/4052260466",
+     "shop": "admsolutions.my",
+     "price": 15.63,
+     "rating": 5.0,
+     "ratingCount": 157,
+     "sold": "380",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Read on the product page 2026-12-26. One option only.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
     }
    ]
   },
@@ -1639,6 +1734,216 @@
      "overseas": false,
      "notes": "Select: BLACK CN95 or BLUE CN95. Product page 2026-12-26 showed RM7.99 to RM9.99; the higher price is used, not from a variant click.",
      "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Phone mount (Baseus PrimeTrip VC2 Flex magnetic mount)",
+   "qty": 1,
+   "notes": "Select VC2 Black.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Official store with a 2-year warranty and 2.2k ratings.",
+   "cons": [
+    "Holds a MagSafe phone or case.",
+    "VC2 Black has no wireless charging.",
+    "Place it outside the airbag path and out of your view of the road."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1123507148/41856968172",
+     "shop": "Baseus Flagship Store",
+     "price": 32.13,
+     "rating": 5.0,
+     "ratingCount": 2200,
+     "sold": "10k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: VC2 Black. Read on the product page 2026-12-26 with this option selected, after voucher, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "USB car charger (Baseus dual port car charger, 30W)",
+   "qty": 1,
+   "notes": "Skip it if your car's own USB ports are enough.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Official store. One USB-C and one USB-A port.",
+   "cons": [
+    "It uses the 12V socket, which the dashcam and tyre inflator also need. 30W is the total for both ports."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1123507148/42650180113",
+     "shop": "Baseus Flagship Store",
+     "price": 22.33,
+     "rating": 5.0,
+     "ratingCount": 982,
+     "sold": "7k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Type-c + USB. Read on the product page 2026-12-26 with this option selected, after voucher, during a timed sale.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Car bin (OATSBASF push-lid car bin, 800 ml)",
+   "qty": 1,
+   "notes": "Optional.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Official store, washable, with 90 bags included.",
+   "cons": [
+    "Fit in the Saga's door pocket or cup holder was not checked.",
+    "Shop age and response rate were not read."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/132682554/4682532810",
+     "shop": "OATSBASF Official Store",
+     "price": 22.31,
+     "rating": 4.9,
+     "ratingCount": 903,
+     "sold": "2k+",
+     "overseas": false,
+     "notes": "Select: black&3 rolls bags. ShopeeVIP price read on the product page 2026-12-26 with the black option selected.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Kneeling pad (NBR kneeling and balance pad)",
+   "qty": 1,
+   "notes": "For cleaning wheels and sills.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Cheap padding for wheels and sills. Shop is nearly 3 years old.",
+   "cons": [
+    "Sold as a fitness pad.",
+    "Keep it away from solvents and iron remover."
+   ],
+   "sources": [],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/1177069353/24272731291",
+     "shop": "SA.Happys home",
+     "price": 5.9,
+     "rating": 4.8,
+     "ratingCount": 1600,
+     "sold": "5k+",
+     "shipsFrom": "Johor",
+     "overseas": false,
+     "notes": "Select: Black-20MM, 44 x 30 cm. Product page 2026-12-26: RM5.90 shown before choosing an option. The 40 mm option may cost more.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    }
+   ]
+  },
+  {
+   "name": "Glass water repellent (Soft99 Glaco Roll On large)",
+   "qty": 1,
+   "notes": "Makes rain bead on the windscreen. Select Glaco BigWater 120ml.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Well-proven windscreen repellent, applied by hand with the built-in felt.",
+   "cons": [
+    "Glass only, not paint, plastic or headlights.",
+    "Clean dry glass, wait 5 to 10 minutes, then wipe off with a damp towel.",
+    "Residue can cause wiper judder or glare."
+   ],
+   "sources": [
+    {
+     "title": "www.soft99.co.jp",
+     "url": "https://www.soft99.co.jp/en/products/detail/04132/"
+    },
+    {
+     "title": "shop.soft99.eu",
+     "url": "https://shop.soft99.eu/products/glaco-roll-on-large-liquid-wiper-120-ml"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/36592523/577884977",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 27.37,
+     "rating": 5.0,
+     "ratingCount": 2000,
+     "sold": "6k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: Glaco BigWater 120ml. Product page 2026-12-26: RM27.37 after voucher, shown before choosing an option. A shop voucher may apply only once per order.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/36592523/1793371671",
+     "shop": "YS AUTOMART SDN BHD",
+     "price": 48.0,
+     "sold": "10k+",
+     "overseas": false,
+     "notes": "Soft99 Ultra Glaco. Select: 70ml. Search-card price; product page not opened.",
+     "tag": "ALT",
+     "checked": "card"
+    }
+   ]
+  },
+  {
+   "name": "Tar and bug remover (IGL Ecoclean Tar)",
+   "qty": 1,
+   "notes": "Only if tar or sap stays after washing.",
+   "verdict": "consider",
+   "priority": "nice",
+   "summary": "Chosen on paint safety: IGL says it is gentle on paint, trim and clear coat, and pH 7. Bug splatter and sap are covered too.",
+   "cons": [
+    "Misses part of the quality rule (rating count, shop age or response rate)",
+    "197 ratings, allowed because it is the official store.",
+    "IGL says avoid plastic contact, do not leave on over 5 minutes, and spot-test first."
+   ],
+   "sources": [
+    {
+     "title": "iglcoatings.com",
+     "url": "https://iglcoatings.com/products/ecoclean-tar-bug/"
+    },
+    {
+     "title": "shop.iglcoatings.com",
+     "url": "https://shop.iglcoatings.com/products/ecoclean-tar-heavy-duty-car-cleaner-road-mud-bird-droppings-tough-tar-stain-remover"
+    }
+   ],
+   "listings": [
+    {
+     "url": "https://shopee.com.my/product/145516020/2314591966",
+     "shop": "IGL Coatings Official Store",
+     "price": 26.87,
+     "rating": 4.9,
+     "ratingCount": 197,
+     "sold": "679",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Select: 100ml. Read on the product page 2026-12-26 with this option selected, after voucher.",
+     "tag": "PICK",
+     "checked": "2026-12-26"
+    },
+    {
+     "url": "https://shopee.com.my/product/19891924/1905373634",
+     "shop": "Chemical Industry Sdn Bhd",
+     "price": 21.0,
+     "rating": 4.8,
+     "ratingCount": 850,
+     "sold": "2k+",
+     "shipsFrom": "Selangor",
+     "overseas": false,
+     "notes": "Waxco Tar Remover, bugs and tree sap. Select: 550ml. Listed price before shop vouchers.",
+     "tag": "ALT",
      "checked": "2026-12-26"
     }
    ]
